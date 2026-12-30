@@ -1,0 +1,12 @@
+16:23 {'NSE bhavcopy': 'not yet', 'NSE full bhavdata (with delivery)': 'not yet', 'NSE PR zip': 'not yet', 'BSE bhavcopy': 'not yet'}
+history done {'NSE bhavcopy': 60, 'NSE full bhavdata (with delivery)': 65, 'NSE PR zip': 60, 'BSE bhavcopy': 60}
+16:30 {'NSE bhavcopy': 'not yet', 'NSE full bhavdata (with delivery)': 'not yet', 'NSE PR zip': 'not yet', 'BSE bhavcopy': 'new file'}
+16:45 {'NSE bhavcopy': 'error: URLError', 'NSE full bhavdata (with delivery)': 'error: URLError', 'NSE PR zip': 'error: URLError', 'BSE bhavcopy': 'error: URLError'}
+17:00 {'NSE bhavcopy': 'new file', 'NSE full bhavdata (with delivery)': 'not yet', 'NSE PR zip': 'not yet', 'BSE bhavcopy': 'unchanged'}
+17:15 {'NSE bhavcopy': 'unchanged', 'NSE full bhavdata (with delivery)': 'new file', 'NSE PR zip': 'not yet', 'BSE bhavcopy': 'unchanged'}
+17:30 {'NSE bhavcopy': 'unchanged', 'NSE full bhavdata (with delivery)': 'unchanged', 'NSE PR zip': 'new file', 'BSE bhavcopy': 'unchanged'}
+17:45 {'NSE bhavcopy': 'error: URLError', 'NSE full bhavdata (with delivery)': 'error: URLError', 'NSE PR zip': 'error: URLError', 'BSE bhavcopy': 'error: URLError'}
+18:00 {'NSE bhavcopy': 'unchanged', 'NSE full bhavdata (with delivery)': 'unchanged', 'NSE PR zip': 'unchanged', 'BSE bhavcopy': 'unchanged'}
+18:15 {'NSE bhavcopy': 'unchanged', 'NSE full bhavdata (with delivery)': 'unchanged', 'NSE PR zip': 'unchanged', 'BSE bhavcopy': 'unchanged'}
+18:30 {'NSE bhavcopy': 'unchanged', 'NSE full bhavdata (with delivery)': 'unchanged', 'NSE PR zip': 'unchanged', 'BSE bhavcopy': 'unchanged'}
+done NSE bhavcopy: 16:33, NSE full bhavdata (with delivery): 17:00, NSE PR zip: 17:15, BSE bhavcopy: 16:29

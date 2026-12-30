@@ -1,0 +1,1229 @@
+status,symbol,type,ex_date_local,ex_date_dev,value_local,value_dev,text_local,text_dev
+only_under_bse_in_dev,20MICRONS,DIVIDEND,2023-07-26,,0.75,,Annual General Meeting/Dividend - Re 0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,20MICRONS,DIVIDEND,2024-07-12,,1.25,,Dividend - Rs 1.25 Per Share,Final Dividend - Rs. - 1.2500
+only_under_bse_in_dev,20MICRONS,DIVIDEND,2025-07-24,,1.25,,Dividend - Rs 1.25 Per Share,Final Dividend - Rs. - 1.2500
+only_under_bse_in_dev,20MICRONS,DIVIDEND,2026-07-17,,1.25,,Dividend - Rs 1.25 Per Share,Final Dividend - Rs. - 1.2500
+value_mismatch,3MINDIA,DIVIDEND,2024-07-05,2024-07-05,685.0,525,Special Dividend - Rs 525 Per Share/ Dividend - Rs 160 Per Share,Special Dividend - Rs 525 Per Share/ Dividend - Rs 160 Per Share
+value_mismatch,3MINDIA,DIVIDEND,2025-07-25,2025-07-25,535.0,160,Dividend - Rs 160 Per Share & Special Dividend - Rs 375,Dividend - Rs 160 Per Share & Special Dividend - Rs 375
+value_mismatch,3MINDIA,DIVIDEND,2026-07-17,2026-07-17,506.0,160.0,Dividend - Rs 160 Per Share/Special Dividend - Rs 346 Per Share,Dividend - Rs 160 Per Share/Special Dividend - Rs 346 Per Share
+value_mismatch,ABBOTINDIA,DIVIDEND,2023-07-21,2023-07-21,325.0,180,Dividend - Rs 180 Per Share/ Special Dividend Rs 145 Per Share,Dividend - Rs 180 Per Share/ Special Dividend Rs 145 Per Share
+value_mismatch,ABBOTINDIA,DIVIDEND,2026-07-24,2026-07-24,656.0,525.0,Dividend - Rs 525 Per Share & Special Dividend Rs 131 Per Share,Dividend - Rs 525 Per Share & Special Dividend Rs 131 Per Share
+missing_in_dev,ABSLBANETF,SPLIT,2021-11-25,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,ABSLNN50ET,SPLIT,2021-11-25,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2021-11-09,,9.5,,Interim Dividend - Rs 9.50 Per Share,Interim Dividend - Rs. - 9.5000
+only_under_bse_in_dev,AJANTPHARM,BONUS,2022-06-22,,0.6667,,Bonus- 1:2,Bonus issue 1:2
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2022-11-11,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2023-08-04,,25.0,,Interim Dividend - Rs 10 Per Share/Special Dividend - Rs 15 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2024-02-08,,26.0,,Interim Dividend - Rs 26 Per Share,Interim Dividend - Rs. - 26.0000
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2024-11-06,,28.0,,Interim Dividend - Rs 28 Per Share,Interim Dividend - Rs. - 28.0000
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2025-11-10,,28.0,,Interim Dividend - Rs 28 Per Share,Interim Dividend - Rs. - 28.0000
+only_under_bse_in_dev,AJANTPHARM,DIVIDEND,2026-08-05,,32.0,,Interim Dividend - Rs 32 Per Share,Interim Dividend - Rs. - 32.0000
+value_mismatch,AKUMS,DIVIDEND,2026-07-03,2026-07-03,3.0,1.0,Dividend - Re 1 Per Share/Special Dividend - Rs 2 Per Share,Dividend - Re 1 Per Share/Special Dividend - Rs 2 Per Share
+only_under_bse_in_dev,ALANKIT,DIVIDEND,2021-09-17,,0.2,,Annual General Meeting/Dividend - Rs 0.20 Per Share,Final Dividend - Rs. - 0.2000
+missing_in_dev,ALANKIT,DIVIDEND,2022-08-03,,0.2,,Annual General Meeting/Dividend - Rs 0.20 Per Share,
+only_under_bse_in_dev,ALANKIT,DIVIDEND,2022-09-21,,0.2,,Annual General Meeting/Dividend - Re 0.20 Per Share,Final Dividend - Rs. - 0.2000
+value_mismatch,ALKEM,DIVIDEND,2023-02-17,2023-02-17,40.0,15,Interim Dividend - Rs 15 Per Share & Special Dividend Rs 25 Per Share,Interim Dividend - Rs 15 Per Share & Special Dividend Rs 25 Per Share
+only_under_bse_in_dev,ALKYLAMINE,DIVIDEND,2022-07-22,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Dividend - Rs. - 10.0000
+only_under_bse_in_dev,ALKYLAMINE,DIVIDEND,2023-07-04,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,ALKYLAMINE,DIVIDEND,2024-06-25,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,ALKYLAMINE,DIVIDEND,2025-06-24,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,ALKYLAMINE,DIVIDEND,2026-06-25,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+missing_in_dev,ALPL30IETF,SPLIT,2024-05-10,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2021-09-15,,2.6,,Annual General Meeting/Dividend - Rs 2.60 Per Share,Final Dividend - Rs. - 2.6000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2021-11-16,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2022-02-18,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2022-09-14,,2.6,,Annual General Meeting/Dividend - Rs 2.60 Per Share,Final Dividend - Rs. - 2.6000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2022-11-14,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2023-02-24,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2023-09-14,,2.6,,Annual General Meeting/Dividend - Rs 2.60 Per Share,Final Dividend - Rs. - 2.6000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2023-11-23,,1.0,,Interim Dividend - Rs 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2024-02-20,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2024-09-13,,2.6,,Dividend - Rs 2.60 Per Share,Final Dividend - Rs. - 2.6000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2024-11-22,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2025-02-18,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2025-09-16,,2.6,,Dividend - Rs 2.60 Per Share,Final Dividend - Rs. - 2.6000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2025-11-18,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2026-02-06,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2026-09-11,,2.9,,Dividend - Rs 2.90 Per Share,Final Dividend - Rs. - 2.9000
+only_under_bse_in_dev,AMRUTANJAN,DIVIDEND,2026-11-06,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+value_mismatch,ANDHRSUGAR,DIVIDEND,2022-09-15,2022-09-15,4.0,2,Annual General Meeting/Dividend - Rs 2 Per Share/Special Dividend - Rs 2 Per Share,Annual General Meeting/Dividend - Rs 2 Per Share/Special Dividend - Rs 2 Per Share
+value_mismatch,ANDHRSUGAR,DIVIDEND,2026-09-18,2026-09-18,1.4,1.2,Dividend - Rs 1.20 Per Share/Special Dividend - Re 0.20 Per Share,Dividend - Rs 1.20 Per Share/Special Dividend - Re 0.20 Per Share
+value_mismatch,ANUP,DIVIDEND,2024-07-26,2024-07-26,20.0,15,Annual General Meeting/Dividend - Rs 15 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 15 Per Share/Special Dividend - Rs 5 Per Share
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2022-02-10,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2022-06-06,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2023-02-07,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2023-06-12,,3.5,,Annual General Meeting/Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2024-02-05,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2024-07-19,,3.5,,Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2025-02-03,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2025-06-13,,4.5,,Dividend - Rs 4.50 Per Share,Final Dividend - Rs. - 4.5000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2026-02-04,,2.5,,Interim Dividend - Rs 2.50 Per Sh,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,APCOTEXIND,DIVIDEND,2026-06-12,,5.5,,Dividend - Rs 5.50 Per Share,Final Dividend - Rs. - 5.5000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2021-08-18,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Dividend - Rs. - 3.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2022-08-18,,11.75,,Annual General Meeting/Dividend - Rs 11.75 Per Share,Dividend - Rs. - 11.7500
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2023-02-24,,6.0,,Interim Dividend - Rs  6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2023-08-18,,9.0,,Annual General Meeting/Dividend - Rs 9 Per Share,Final Dividend - Rs. - 9.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2024-02-20,,6.0,,Interim Dividend - Rs  6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2024-08-16,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2025-02-14,,9.0,,Interim Dividend - Rs 9 Per Share,Interim Dividend - Rs. - 9.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2025-08-19,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2026-02-16,,10.0,,Interim Dividend - Rs 10 Per Sh,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,APOLLOHOSP,DIVIDEND,2026-08-14,,10.0,,Dividend - Rs 10 Per Sh,Final Dividend - Rs. - 10.0000
+value_mismatch,APOLLOTYRE,DIVIDEND,2023-07-14,2023-07-14,4.5,4,Dividend - Rs 4 Per Share/ Special Dividend - Re 0.50 Per Share,Dividend - Rs 4 Per Share/ Special Dividend - Re 0.50 Per Share
+value_mismatch,ARIES,DIVIDEND,2026-09-22,2026-09-22,2.5,1.5,Dividend - Rs 1.50 Per Share/Special Dividend - Re 1 Per Share,Dividend - Rs 1.50 Per Share/Special Dividend - Re 1 Per Share
+value_mismatch,ARVIND,DIVIDEND,2023-07-21,2023-07-21,5.75,3.75,Annual General Meeting/Dividend - Rs 3.75 Per Share/Special Dividend Rs 2 Per Share,Annual General Meeting/Dividend - Rs 3.75 Per Share/Special Dividend Rs 2 Per Share
+value_mismatch,ARVIND,DIVIDEND,2024-07-19,2024-07-19,4.75,3.75,Dividend - Rs 3.75 Per Share/Special Dividend - Re 1 Per Share,Dividend - Rs 3.75 Per Share/Special Dividend - Re 1 Per Share
+value_mismatch,ARVSMART,DIVIDEND,2023-07-21,2023-07-21,3.3,1.65,Annual General Meeting/Dividend - Rs 1.65 Per Share/Special Dividend - Rs 1.65 Per Share,Annual General Meeting/Dividend - Rs 1.65 Per Share/Special Dividend - Rs 1.65 Per Share
+value_mismatch,ARVSMART,DIVIDEND,2024-07-18,2024-07-18,3.5,2.5,Annual General Meeting/Dividend - Rs 2.50 Per Share/Special Dividend - Re 1 Per Share,Annual General Meeting/Dividend - Rs 2.50 Per Share/Special Dividend - Re 1 Per Share
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2021-09-02,,0.4,,Annual General Meeting/Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2022-02-23,,0.4,,Interim Dividend - Rs 0.40 Per Share,Interim Dividend - Rs. - 0.4000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2022-09-08,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2023-09-21,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2024-09-17,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2025-04-11,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2025-09-18,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2026-02-18,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ASHIANA,DIVIDEND,2026-09-22,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2021-10-28,,3.65,,Interim Dividend - Rs 3.65 Per Share,Interim Dividend - Rs. - 3.6500
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2022-06-09,,15.5,,Dividend - Rs 15.50 Per Share,Final Dividend - Rs. - 15.5000
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2022-10-31,,4.4,,Interim Dividend - Rs 4.40 Per Share,Interim Dividend - Rs. - 4.4000
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2023-06-09,,21.25,,Dividend - Rs 21.25 Per Share,Final Dividend - Rs. - 21.2500
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2023-11-03,,5.15,,Interim Dividend - Rs 5.15 Per Share,Interim Dividend - Rs. - 5.1500
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2024-06-11,,28.15,,Dividend - Rs 28.15 Per Share,Final Dividend - Rs. - 28.1500
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2024-11-19,,4.25,,Interim Dividend - Rs 4.25 Per Share,Interim Dividend - Rs. - 4.2500
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2025-06-10,,20.55,,Dividend - Rs 20.55 Per Share,Final Dividend - Rs. - 20.5500
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2025-11-18,,4.5,,Interim Dividend - Rs 4.50 Per Share,Interim Dividend - Rs. - 4.5000
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2026-06-23,,23.0,,Dividend - Rs 23 Per Share,Final Dividend - Rs. - 23.0000
+only_under_bse_in_dev,ASIANPAINT,DIVIDEND,2026-11-04,,5.75,,Interim Dividend - Rs 5.75 Per Share,Interim Dividend - Rs. - 5.7500
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2021-08-23,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2021-11-17,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2022-08-19,,1.75,,Dividend - Rs 1.75 Per Share,Final Dividend - Rs. - 1.7500
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2022-11-18,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,ASTRAL,BONUS,2023-03-14,,0.75,,Bonus 1:3,Bonus issue 1:3
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2023-08-04,,2.25,,Dividend - Rs 2.25 Per Share,Final Dividend - Rs. - 2.2500
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2023-10-27,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2024-08-16,,2.25,,Dividend - Rs 2.25 Per Share,Final Dividend - Rs. - 2.2500
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2024-11-14,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2025-08-14,,2.25,,Dividend - Rs 2.25 Per Share,Final Dividend - Rs. - 2.2500
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2025-11-11,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2026-08-14,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,ASTRAL,DIVIDEND,2026-11-13,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ATULAUTO,DIVIDEND,2026-09-11,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2021-08-27,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2021-11-17,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2022-02-18,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2022-06-06,,4.5,,Interim Dividend - Rs 4.50 Per Share,Interim Dividend - Rs. - 4.5000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2023-02-17,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2023-11-20,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2024-02-20,,1.5,,Interim Dividend - Rs  1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2025-08-08,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,AUROPHARMA,DIVIDEND,2026-11-11,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+missing_in_dev,AUTOIETF,SPLIT,2024-03-01,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,AVANTIFEED,DIVIDEND,2022-08-04,,6.25,,Annual General Meeting/Dividend - Rs 6.25 Per Share,Dividend - Rs. - 6.2500
+only_under_bse_in_dev,AVANTIFEED,DIVIDEND,2023-08-03,,6.25,,Annual General Meeting/Dividend - Rs 6.25 Per Share,Dividend - Rs. - 6.2500
+only_under_bse_in_dev,AVANTIFEED,DIVIDEND,2024-07-30,,6.75,,Annual General Meeting/Dividend - Rs 6.75 Per Share,Dividend - Rs. - 6.7500
+only_under_bse_in_dev,AVANTIFEED,DIVIDEND,2025-08-07,,9.0,,Dividend - Rs 9 Per Share,Final Dividend - Rs. - 9.0000
+only_under_bse_in_dev,AVANTIFEED,DIVIDEND,2026-08-07,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2021-08-17,,0.4,,Annual General Meeting/Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2022-02-16,,0.4,,Interim Dividend - Rs 0.40 Per Share,Interim Dividend - Rs. - 0.4000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2022-08-12,,0.6,,Annual General Meeting/Dividend - Rs 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2023-02-21,,0.4,,Interim Dividend - Re 0.40 Per Share,Interim Dividend - Rs. - 0.4000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2023-08-18,,0.6,,Annual General Meeting/Dividend - Rs  0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2024-02-22,,0.3,,Interim Dividend - Re 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2024-08-02,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2025-02-20,,0.3,,Interim Dividend - Re 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2025-08-06,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2026-02-18,,0.35,,Interim Dividend - Re 0.35 Per Share,Interim Dividend - Rs. - 0.3500
+only_under_bse_in_dev,AVTNPL,DIVIDEND,2026-08-10,,0.45,,Dividend - Re 0.45 Per Share,Final Dividend - Rs. - 0.4500
+only_under_bse_in_dev,AXISBANK,DIVIDEND,2022-07-07,,1.0,,Dividend - Rs 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AXISBANK,DIVIDEND,2023-07-07,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AXISBANK,DIVIDEND,2024-07-12,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AXISBANK,DIVIDEND,2025-07-04,,1.0,,Dividend - Re 1 Per Sh,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,AXISBANK,DIVIDEND,2026-07-10,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+value_mismatch,BAJAJHLDNG,DIVIDEND,2026-06-30,2026-06-30,130.0,210.0,Dividend - Rs 80 Per Share & Special Dividend Rs 50 Per Share,Dividend - Rs 130 Per Share ; Dividend - Rs 80 Per Share & Special Dividend Rs 50 Per Share
+value_mismatch,BAJAJNIV,DIVIDEND,2025-06-27,2025-06-27,60.0,30,Dividend - Rs 30 Per Share/ Special Dividend - Rs 30 Per Share,Dividend - Rs 30 Per Share/ Special Dividend - Rs 30 Per Share
+only_under_bse_in_dev,BAJFINANCE,DIVIDEND,2022-06-30,,20.0,,Dividend - Rs 20 Per Share,Dividend - Rs. - 20.0000
+only_under_bse_in_dev,BAJFINANCE,DIVIDEND,2023-06-30,,30.0,,Dividend - Rs 30 Per Share,Final Dividend - Rs. - 30.0000
+only_under_bse_in_dev,BAJFINANCE,DIVIDEND,2024-06-21,,36.0,,Dividend - Rs 36 Per Share,Final Dividend - Rs. - 36.0000
+only_under_bse_in_dev,BAJFINANCE,DIVIDEND,2025-05-09,,12.0,,Special Dividend - Rs 12 Per Share,Special Dividend - Rs. - 12.0000
+only_under_bse_in_dev,BAJFINANCE,DIVIDEND,2025-05-30,,44.0,,Dividend - Rs 44 Per Share,Final Dividend - Rs. - 44.0000
+only_under_bse_in_dev,BAJFINANCE,BONUS,2025-06-16,,0.2,,Bonus 4:1,Bonus issue 4:1
+only_under_bse_in_dev,BAJFINANCE,SPLIT,2025-06-16,,0.5,,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share,Bonus issue 4:1
+only_under_bse_in_dev,BAJFINANCE,DIVIDEND,2026-06-30,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,BALAMINES,DIVIDEND,2022-06-21,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,BALAMINES,DIVIDEND,2023-07-03,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,BALAMINES,DIVIDEND,2024-07-04,,11.0,,Annual General Meeting/Dividend - Rs 11 Per Share,Final Dividend - Rs. - 11.0000
+only_under_bse_in_dev,BALAMINES,DIVIDEND,2025-08-01,,11.0,,Dividend - Rs 11 Per Share,Final Dividend - Rs. - 11.0000
+only_under_bse_in_dev,BALAMINES,DIVIDEND,2026-07-03,,11.0,,Dividend - Rs 11 Per Share,Final Dividend - Rs. - 11.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2021-11-17,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2022-02-21,,16.0,,Interim Dividend - Rs 4 Per Share/Special Dividend - Rs 12 Per Share,Special Dividend - Rs. - 12.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2022-06-24,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2022-08-11,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2022-11-21,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2023-02-17,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2023-07-11,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2023-08-11,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2023-10-31,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2024-02-02,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2024-07-05,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2024-08-20,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2024-10-31,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2025-01-30,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2025-07-11,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2025-07-31,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2025-11-07,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2026-02-02,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2026-07-17,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2026-08-04,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BALKRISIND,DIVIDEND,2026-11-11,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BANKBARODA,DIVIDEND,2022-06-17,,2.85,,Annual General Meeting/Dividend - Rs 2.85 Per Share,Dividend - Rs. - 2.8500
+only_under_bse_in_dev,BANKBARODA,DIVIDEND,2023-06-30,,5.5,,Annual General Meeting/Dividend - Rs 5.50 Per Share,Dividend - Rs. - 5.5000
+only_under_bse_in_dev,BANKBARODA,DIVIDEND,2024-06-28,,7.6,,Annual General Meeting/Dividend - Rs 7.60 Per Share,Dividend - Rs. - 7.6000
+only_under_bse_in_dev,BANKBARODA,DIVIDEND,2025-06-06,,8.35,,Dividend - Rs 8.35 Per Share,Final Dividend - Rs. - 8.3500
+only_under_bse_in_dev,BANKBARODA,DIVIDEND,2026-06-05,,8.5,,Dividend - Rs 8.50 Per Share,Dividend - Rs. - 8.5000
+missing_in_dev,BANKNIFTY1,SPLIT,2026-02-27,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2022-08-04,,54.5,,Annual General Meeting/Dividend - Rs 4 Per Share/Special Dividend - Rs 50.5 Per Share,Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2023-08-03,,13.5,,Annual General Meeting/Dividend - Rs  13.50 Per Share,Dividend - Rs. - 13.5000
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2024-07-31,,12.0,,Annual General Meeting/Dividend - Rs 12 Per Share,Final Dividend - Rs. - 12.0000
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2024-08-16,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2025-08-01,,9.0,,Dividend - Rs 9 Per Share,Final Dividend - Rs. - 9.0000
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2026-07-31,,9.0,,Dividend - Rs 9 Per Share,Dividend - Rs. - 9.0000
+only_under_bse_in_dev,BATAINDIA,DIVIDEND,2026-08-19,,25.0,,Interim Dividend - Rs 25 Per Share,Interim Dividend - Rs. - 25.0000
+only_under_bse_in_dev,BBTC,DIVIDEND,2021-09-03,,1.2,,Dividend - Rs 1.20 Per Share,Dividend - Rs. - 1.2000
+only_under_bse_in_dev,BBTC,DIVIDEND,2022-08-17,,1.2,,Dividend - Rs 1.20  Per Share,Dividend - Rs. - 1.2000
+only_under_bse_in_dev,BBTC,DIVIDEND,2023-09-22,,1.2,,Annual General Meeting/Dividend - Rs 1.20 Per Share,Dividend - Rs. - 1.2000
+only_under_bse_in_dev,BBTC,DIVIDEND,2024-08-09,,1.2,,Annual General Meeting/Dividend - Rs 1.20 Per Share,Dividend - Rs. - 1.2000
+only_under_bse_in_dev,BBTC,DIVIDEND,2025-02-21,,13.0,,Interim Dividend - Rs 13 Per Share,Interim Dividend - Rs. - 13.0000
+only_under_bse_in_dev,BBTC,DIVIDEND,2025-03-27,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BBTC,DIVIDEND,2026-02-20,,17.0,,Interim Dividend - Rs 17 Per Share,Interim Dividend - Rs. - 17.0000
+value_mismatch,BEPL,DIVIDEND,2023-06-09,2023-06-09,15.0,1,Annual General Meeting/Dividend - Re 1 Per Share/ Special Dividend - Rs 14 Per Share,Annual General Meeting/Dividend - Re 1 Per Share/ Special Dividend - Rs 14 Per Share
+only_under_bse_in_dev,BERGEPAINT,DIVIDEND,2021-08-18,,2.8,,Annual General Meeting/Dividend - Rs 2.80  Per Share,Dividend - Rs. - 2.8000
+only_under_bse_in_dev,BERGEPAINT,DIVIDEND,2022-08-18,,3.1,,Annual General Meeting/Dividend - Rs 3.10 Per Share,Dividend - Rs. - 3.1000
+only_under_bse_in_dev,BERGEPAINT,DIVIDEND,2023-08-04,,3.2,,Annual General Meeting/Dividend - Rs  3.20 Per Share,Dividend - Rs. - 3.2000
+only_under_bse_in_dev,BERGEPAINT,BONUS,2023-09-22,,0.8333,,Bonus 1:5,Bonus issue 1:5
+only_under_bse_in_dev,BERGEPAINT,DIVIDEND,2024-08-05,,3.5,,Annual General Meeting/Dividend - Rs 3.50 Per Share,Dividend - Rs. - 3.5000
+only_under_bse_in_dev,BERGEPAINT,DIVIDEND,2025-08-05,,3.8,,Dividend - Rs 3.80 Per Share,Dividend - Rs. - 3.8000
+only_under_bse_in_dev,BERGEPAINT,DIVIDEND,2026-08-05,,4.0,,Dividend - Rs 4 Per Share,Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BHAGERIA,DIVIDEND,2022-07-21,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Dividend - Rs. - 4.0000
+only_under_bse_in_dev,BHAGERIA,DIVIDEND,2023-09-01,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,BHAGERIA,DIVIDEND,2024-08-23,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,BHAGERIA,DIVIDEND,2025-07-25,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Dividend - Rs. - 1.5000
+only_under_bse_in_dev,BHAGERIA,DIVIDEND,2026-07-24,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,BHEL,DIVIDEND,2022-09-15,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,BHEL,DIVIDEND,2023-08-11,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,BHEL,DIVIDEND,2024-08-09,,0.25,,Dividend - Rs 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,BHEL,DIVIDEND,2025-08-01,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,BHEL,DIVIDEND,2026-07-17,,1.4,,Dividend - Rs 1.40 Per Share,Final Dividend - Rs. - 1.4000
+value_mismatch,BIRLANU,DIVIDEND,2022-07-21,2022-07-21,45.0,25,Annual General Meeting/Dividend - Rs 25 Per Share/Special Dividend - Rs 20 Per Share,Annual General Meeting/Dividend - Rs 25 Per Share/Special Dividend - Rs 20 Per Share
+only_under_bse_in_dev,BOMDYEING,DIVIDEND,2024-08-07,,1.2,,Annual General Meeting/Dividend - Rs 1.20 Per Share,Final Dividend - Rs. - 1.2000
+only_under_bse_in_dev,BOMDYEING,DIVIDEND,2025-08-06,,1.2,,Dividend - Rs 1.20 Per Share,Final Dividend - Rs. - 1.2000
+only_under_bse_in_dev,BOMDYEING,DIVIDEND,2026-07-31,,0.4,,Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+value_mismatch,BOSCHLTD,DIVIDEND,2022-07-14,2022-07-14,210.0,110,Annual General Meeting/Dividend - Rs 110 Per Share/Special Dividend - Rs 100 Per Share,Annual General Meeting/Dividend - Rs 110 Per Share/Special Dividend - Rs 100 Per Share
+value_mismatch,BPCL,DIVIDEND,2021-09-16,2021-09-16,58.0,23,Annual General Meeting/Dividend - Rs 23 Per Share/Special Dividend - Rs 35 Per Share,Annual General Meeting/Dividend - Rs 23 Per Share/Special Dividend - Rs 35 Per Share
+only_under_bse_in_dev,BRITANNIA,DIVIDEND,2022-06-20,,56.5,,Annual General Meeting/Dividend - Rs 56.50 Per Share,Final Dividend - Rs. - 56.5000
+only_under_bse_in_dev,BRITANNIA,DIVIDEND,2023-04-13,,72.0,,Interim Dividend - Rs 72 Per Share,Interim Dividend - Rs. - 72.0000
+only_under_bse_in_dev,BRITANNIA,DIVIDEND,2024-08-05,,73.5,,Annual General Meeting/ Dividend - Rs 73.5 Per Share,Final Dividend - Rs. - 73.5000
+only_under_bse_in_dev,BRITANNIA,DIVIDEND,2025-08-04,,75.0,,Dividend - Rs 75 Per Share,Final Dividend - Rs. - 75.0000
+only_under_bse_in_dev,BRITANNIA,DIVIDEND,2026-07-31,,90.5,,Dividend - Rs 90.50 Per Share,Final Dividend - Rs. - 90.5000
+missing_in_dev,BSE500IETF,SPLIT,2021-10-28,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,BSLGOLDETF,SPLIT,2021-11-25,,0.01,,Inferred from price: 1:100 split,
+missing_in_dev,BSLNIFTY,SPLIT,2021-11-25,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,BSLSENETFG,SPLIT,2021-11-25,,0.1,,Inferred from price: 1:10 split,
+value_mismatch,CAMS,DIVIDEND,2024-11-08,2024-11-08,25.0,14.5,Interim Dividend - Rs 14.5 Per Share/Special Dividend - Rs 10.5 Per Share,Interim Dividend - Rs 14.5 Per Share/Special Dividend - Rs 10.5 Per Share
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2021-09-20,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2022-05-23,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2022-09-21,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2023-06-09,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2023-09-14,,2.5,,Annual General Meeting/Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2024-05-31,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2024-09-23,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2025-05-30,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2025-09-12,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2026-05-29,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,CAPLIPOINT,DIVIDEND,2026-09-18,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2022-02-21,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2022-07-21,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2023-02-10,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2023-07-25,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2024-02-12,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2024-07-22,,2.5,,Annual General Meeting/Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2025-02-18,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2025-07-31,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2026-02-04,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,CARBORUNIV,DIVIDEND,2026-07-31,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+value_mismatch,CARERATING,DIVIDEND,2023-07-07,2023-07-07,15.0,7,Dividend - Rs 7 Per Share /Special Dividend - Rs 8 Per Share,Dividend - Rs 7 Per Share /Special Dividend - Rs 8 Per Share
+value_mismatch,CASTROLIND,DIVIDEND,2025-03-18,2025-03-18,9.5,5,Dividend - Rs 5 Per Share & Special Dividend - Rs 4.50 Per Share,Dividend - Rs 5 Per Share & Special Dividend - Rs 4.50 Per Share
+missing_in_dev,CCAVENUE,SPLIT,2026-10-19,,10.0,,Inferred from price: 10:1 consolidation,
+only_under_bse_in_dev,CCL,DIVIDEND,2021-08-18,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CCL,DIVIDEND,2022-01-31,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,CCL,DIVIDEND,2022-08-25,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CCL,DIVIDEND,2023-01-31,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,CCL,DIVIDEND,2023-08-11,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CCL,DIVIDEND,2024-02-15,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,CCL,DIVIDEND,2024-09-13,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CCL,DIVIDEND,2025-08-07,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,CCL,DIVIDEND,2026-02-10,,2.75,,Interim Dividend - Rs 2.75 Per Share,Interim Dividend - Rs. - 2.7500
+only_under_bse_in_dev,CCL,DIVIDEND,2026-09-01,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+value_mismatch,CDSL,DIVIDEND,2024-07-16,2024-07-16,22.0,19,Dividend - Rs 19/ Special Dividend - Rs 3 Per Share,Dividend - Rs 19/ Special Dividend - Rs 3 Per Share
+value_mismatch,CERA,DIVIDEND,2022-06-13,2022-06-13,35.0,20,Annual General Meeting/Dividend - Rs 20 Per Share/ Special Dividend - Rs 15 Per Share,Annual General Meeting/Dividend - Rs 20 Per Share/ Special Dividend - Rs 15 Per Share
+only_under_bse_in_dev,CGCL,DIVIDEND,2021-09-07,,0.4,,Annual General Meeting/Dividend - Rs 0.40 Per Share,Dividend - Rs. - 0.4000
+only_under_bse_in_dev,CGCL,DIVIDEND,2022-09-15,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,CGCL,RIGHTS,2023-02-17,,,,Rights 11:64 @ Premium Rs 473/-,Right Issue of Equity Shares
+only_under_bse_in_dev,CGCL,DIVIDEND,2023-08-23,,0.5,,Dividend - Rs 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,CGCL,BONUS,2024-03-05,,0.5,,Bonus 1:1,Bonus issue 1:1
+only_under_bse_in_dev,CGCL,SPLIT,2024-03-05,,0.5,,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share,Bonus issue 1:1
+only_under_bse_in_dev,CGCL,DIVIDEND,2024-09-09,,0.15,,Dividend - Re 0.15 Per Share,Final Dividend - Rs. - 0.1500
+only_under_bse_in_dev,CGCL,DIVIDEND,2025-09-11,,0.2,,Dividend - Re 0.20 Per Share,Final Dividend - Rs. - 0.2000
+only_under_bse_in_dev,CGCL,DIVIDEND,2026-09-04,,0.2,,Dividend - Re 0.20 Per Share,Final Dividend - Rs. - 0.2000
+value_mismatch,CIPLA,DIVIDEND,2025-06-27,2025-06-27,16.0,13,Dividend - Rs 13 Per Share/Special Dividend - Rs 3 Per Share,Dividend - Rs 13 Per Share/Special Dividend - Rs 3 Per Share
+value_mismatch,CMSINFO,DIVIDEND,2025-05-23,2025-05-23,6.25,3.25,Dividend - Rs 3.25 Per Share/Special Dividend - Rs 3 Per Share,Dividend - Rs 3.25 Per Share/Special Dividend - Rs 3 Per Share
+value_mismatch,COHANCE,DIVIDEND,2022-02-15,2022-02-15,3.0,1,Interim Dividend - Re 1 Per Share/ Special Dividend - Rs 2 Per Share,Interim Dividend - Re 1 Per Share/ Special Dividend - Rs 2 Per Share
+value_mismatch,COHANCE,DIVIDEND,2022-05-13,2022-05-13,2.0,1,Interim Dividend - Re 1 Per Share/Special Dividend - Re 1 Per Share,Interim Dividend - Re 1 Per Share/Special Dividend - Re 1 Per Share
+value_mismatch,COHANCE,DIVIDEND,2022-09-09,2022-09-09,6.0,1,Interim Dividend - Re 1 Per Share/Special Dividend- Rs 5 Per Share,Interim Dividend - Re 1 Per Share/Special Dividend- Rs 5 Per Share
+missing_in_dev,CONS,SPLIT,2026-02-27,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2022-02-14,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2022-07-14,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2023-02-17,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2023-07-14,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2024-07-26,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2025-02-05,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2025-07-17,,9.0,,Dividend - Rs 6 Per Share & Special Dividend Rs 3 Per Share,Special Dividend - Rs. - 3.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2026-02-04,,9.0,,Interim Dividend - Rs 9 Per Share,Interim Dividend - Rs. - 9.0000
+only_under_bse_in_dev,COROMANDEL,DIVIDEND,2026-07-16,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2021-11-24,,9.0,,Interim Dividend - Rs 9 Per Share,Interim Dividend - Rs. - 9.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2022-03-30,,22.0,,Annual General Meeting/Dividend - Rs 15  Per Share/ Special Dividend - Rs 7 Per Share,Final Dividend - Rs. - 15.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2022-05-06,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2022-08-04,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2022-11-04,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2023-03-31,,23.0,,Annual General Meeting/Dividend - Rs 23 Per Share,Final Dividend - Rs. - 23.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2023-05-04,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2023-08-02,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2023-11-22,,11.0,,Interim Dividend - Rs 11 Per Share,Interim Dividend - Rs. - 11.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2024-03-28,,28.0,,Annual General Meeting/Dividend - Rs 28 Per Share,Final Dividend - Rs. - 28.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2024-05-03,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2024-07-31,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2024-10-30,,15.0,,Interim Dividend - Rs 15 Per Share,Interim Dividend - Rs. - 15.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2025-04-11,,26.0,,Dividend - Rs 26 Per Share,Final Dividend - Rs. - 26.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2025-05-07,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2025-07-28,,9.0,,Interim Dividend - Rs 9 Per Share,Interim Dividend - Rs. - 9.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2025-10-27,,16.0,,Interim Dividend - Rs 16 Per Share,Interim Dividend - Rs. - 16.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2026-04-02,,28.0,,Dividend - Rs 28 Per Share,Final Dividend - Rs. - 28.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2026-04-23,,9.0,,Interim Dividend - Rs 9 Per Share,Interim Dividend
+only_under_bse_in_dev,CRISIL,DIVIDEND,2026-07-27,,10.0,,Interim Dividend - Rs 10  Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,CRISIL,DIVIDEND,2026-10-29,,17.0,,Interim Dividend - Rs 17 Per Share,Interim Dividend - Rs. - 17.0000
+value_mismatch,CSLFINANCE,DIVIDEND,2026-09-11,2026-09-11,10.0,3.0,Dividend - Rs 3 Per Share & Special Dividend Rs 7 Per Share,Dividend - Rs 3 Per Share & Special Dividend Rs 7 Per Share
+value_mismatch,DATAMATICS,DIVIDEND,2023-09-22,2023-09-22,5.0,3.75,Annual General Meeting/Dividend - Rs 3.75 Per Share/Special Dividend - Rs 1.25 Per Share,Annual General Meeting/Dividend - Rs 3.75 Per Share/Special Dividend - Rs 1.25 Per Share
+only_under_bse_in_dev,DEEPAKNTR,DIVIDEND,2022-07-25,,7.0,,Annual General Meeting/Dividend - Rs  7 Per Sh,Dividend - Rs. - 7.0000
+only_under_bse_in_dev,DEEPAKNTR,DIVIDEND,2023-07-27,,7.5,,Annual General Meeting/Dividend - Rs  7.50 Per Share,Final Dividend - Rs. - 7.5000
+only_under_bse_in_dev,DEEPAKNTR,DIVIDEND,2024-07-29,,7.5,,Annual General Meeting/Dividend - Rs 7.50 Per Share,Dividend - Rs. - 7.5000
+only_under_bse_in_dev,DEEPAKNTR,DIVIDEND,2025-08-04,,7.5,,Dividend - Rs 7.50 Per Share,Dividend - Rs. - 7.5000
+only_under_bse_in_dev,DEEPAKNTR,DIVIDEND,2026-07-27,,7.5,,Dividend - Rs 7.50 Per Share,Final Dividend - Rs. - 7.5000
+value_mismatch,DHAMPURSUG,DIVIDEND,2023-04-18,2023-04-18,6.0,5,Interim Dividend - Rs 5 Per Share/ Special Dividend - Rs 1 Per Share,Interim Dividend - Rs 5 Per Share/ Special Dividend - Rs 1 Per Share
+value_mismatch,DICIND,DIVIDEND,2022-03-14,2022-03-14,5.0,3,Dividend - Rs 3 Per Share/Special Dividend - Rs 2 Per Sh,Dividend - Rs 3 Per Share/Special Dividend - Rs 2 Per Sh
+value_mismatch,DLINKINDIA,DIVIDEND,2023-08-18,2023-08-18,10.0,5,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share
+value_mismatch,DLINKINDIA,DIVIDEND,2024-07-12,2024-07-12,13.0,8,Annual General Meeting/Dividend - Rs 8 Per Share & Special Dividend Rs 5 Per Share,Annual General Meeting/Dividend - Rs 8 Per Share & Special Dividend Rs 5 Per Share
+value_mismatch,DLINKINDIA,DIVIDEND,2026-07-10,2026-07-10,27.5,20.0,Dividend - Rs 20 Per Share/Special Dividend - Rs 7.50,Dividend - Rs 20 Per Share/Special Dividend - Rs 7.50
+missing_in_dev,DPSCLTD,DIVIDEND,2021-09-08,,0.05,,Annual General Meeting/Dividend - Rs 0.05 Per Share,
+missing_in_dev,DPSCLTD,DIVIDEND,2022-09-08,,0.05,,Annual General Meeting/Dividend - Rs  0.05 Per Share,
+missing_in_dev,DPSCLTD,DIVIDEND,2023-09-15,,0.05,,Annual General Meeting/Dividend - Re 0.05 Per Share,
+missing_in_dev,DPSCLTD,DIVIDEND,2024-09-20,,0.05,,Annual General Meeting/Dividend - Re 0.05 Per Share,
+missing_in_dev,DPSCLTD,DIVIDEND,2025-09-12,,0.05,,Dividend - Re 0.05 Per Share,
+only_under_bse_in_dev,DTIL,DIVIDEND,2025-08-01,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,DTIL,DIVIDEND,2026-08-12,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+value_mismatch,DVL,DIVIDEND,2025-08-01,2025-08-01,5.0,6,Dividend - Rs 5 Per Share,Dividend - Re 1 Per Share ; Dividend - Rs 5 Per Share
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2021-08-26,,0.55,,Annual General Meeting/Dividend - Rs 0.55 Per Share,Final Dividend - Rs. - 0.5500
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2022-04-07,,0.25,,Interim Dividend - Re 0.25  Per Share,Interim Dividend - Rs. - 0.2500
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2022-08-25,,1.2,,Annual General Meeting/Dividend - Rs  1.20 Per Share,Final Dividend - Rs. - 1.2000
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2023-04-13,,0.25,,Interim Dividend - Re 0.25 Per Share,Interim Dividend - Rs. - 0.2500
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2023-09-18,,1.25,,Annual General Meeting/Dividend - Rs  1.25 Per Share,Final Dividend - Rs. - 1.2500
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2024-09-17,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2025-09-11,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,EDELWEISS,DIVIDEND,2026-09-11,,1.5,,Dividend - Rs 1.50 Per Share,Dividend - Rs. - 1.5000
+only_under_bse_in_dev,EIDPARRY,DIVIDEND,2021-11-17,,5.5,,Interim Dividend - Rs 5.50 Per Share,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,EIDPARRY,DIVIDEND,2022-03-10,,5.5,,Interim Dividend - Rs 5.50 Per Sh,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,EIDPARRY,DIVIDEND,2022-11-22,,5.5,,Interim Dividend - Rs 5.50 Per Share,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,EIDPARRY,DIVIDEND,2023-04-21,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EIDPARRY,DIVIDEND,2023-11-21,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+value_mismatch,ELECON,DIVIDEND,2022-06-09,2022-06-09,1.4,1,Annual General Meeting/Final Dividend- Re 1 Per Share/Special Dividend- Rs 0.40 Per Share,Annual General Meeting/Final Dividend- Re 1 Per Share/Special Dividend- Rs 0.40 Per Share
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2021-11-08,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2022-02-10,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2022-11-18,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2023-02-13,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2023-11-15,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2024-02-16,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2024-11-18,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2025-02-04,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2025-05-22,,2.0,,Special Dividend - Rs 2 Per Share,Special Dividend - Rs. - 2.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2025-11-14,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2026-02-10,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,EMAMILTD,DIVIDEND,2026-11-13,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+value_mismatch,EMKAY,DIVIDEND,2025-08-04,2025-08-04,4.0,1.5,Dividend - Rs 1.50 Per Share & Special Dividend Rs 2.50 Per Share,Dividend - Rs 1.50 Per Share & Special Dividend Rs 2.50 Per Share
+value_mismatch,EMPIND,DIVIDEND,2026-09-09,2026-09-09,50.0,25.0,Dividend - Rs 25 Per Share & Special Dividend Rs 25 Per Share,Dividend - Rs 25 Per Share & Special Dividend Rs 25 Per Share
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2021-09-06,,0.6,,Dividend - Rs 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2022-02-16,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2022-09-02,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2023-02-13,,2.0,,Interim Dividend - Rs  2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2023-08-25,,1.0,,Dividend - Re 1 Per Sh,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2024-02-12,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2024-08-21,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2025-02-14,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2025-08-29,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2025-12-04,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2026-03-06,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2026-09-24,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,ENGINERSIN,DIVIDEND,2026-11-05,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,FCL,DIVIDEND,2022-07-28,,0.4,,Annual General Meeting/Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,FCL,DIVIDEND,2023-09-08,,0.8,,Dividend - Re 0.80 Per Share,Final Dividend - Rs. - 0.8000
+only_under_bse_in_dev,FCL,DIVIDEND,2024-02-26,,1.2,,Interim Dividend - Rs 1.20 Per Share,Interim Dividend - Rs. - 1.2000
+only_under_bse_in_dev,FCL,DIVIDEND,2024-09-03,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,FCL,DIVIDEND,2025-02-18,,0.4,,Interim Dividend - Re 0.4 Per Share,Interim Dividend - Rs. - 0.4000
+only_under_bse_in_dev,FCL,DIVIDEND,2025-09-12,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,FCL,DIVIDEND,2025-10-03,,0.8,,Interim Dividend - Re 0.80 Per Share,Interim Dividend - Rs. - 0.8000
+only_under_bse_in_dev,FCL,BONUS,2025-10-31,,0.2,,Bonus 4:1,Bonus issue 4:1
+only_under_bse_in_dev,FCL,SPLIT,2025-10-31,,0.5,,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share,Bonus issue 4:1
+only_under_bse_in_dev,FCL,DIVIDEND,2026-09-04,,0.05,,Dividend - Re 0.05 Per Share,Final Dividend - Rs. - 0.0500
+only_under_bse_in_dev,FEDERALBNK,DIVIDEND,2022-07-19,,1.8,,Annual General Meeting/Dividend - Rs  1.80 Per Share,Final Dividend - Rs. - 1.8000
+only_under_bse_in_dev,FEDERALBNK,DIVIDEND,2023-08-11,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,FEDERALBNK,DIVIDEND,2024-08-23,,1.2,,Annual General Meeting/Dividend - Rs 1.20 Per Share,Final Dividend - Rs. - 1.2000
+only_under_bse_in_dev,FEDERALBNK,DIVIDEND,2025-08-22,,1.2,,Dividend - Rs 1.20 Per Share,Final Dividend - Rs. - 1.2000
+only_under_bse_in_dev,FEDERALBNK,DIVIDEND,2026-08-14,,1.2,,Dividend - Rs 1.20 Per Share,Final Dividend - Rs. - 1.2000
+value_mismatch,FINEORG,DIVIDEND,2021-08-13,2021-08-13,11.0,6,Annual General Meeting/Dividend - Rs 6 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 6 Per Share/Special Dividend - Rs 5 Per Share
+value_mismatch,FINPIPE,DIVIDEND,2021-09-14,2021-09-14,4.0,2,Annual General Meeting/Dividend - Rs 2 Per Share/Special Dividend - Rs 2 Per Share,Annual General Meeting/Dividend - Rs 2 Per Share/Special Dividend - Rs 2 Per Share
+value_mismatch,FINPIPE,DIVIDEND,2022-08-22,2022-08-22,4.0,2,Annual General Meeting/Dividend - Rs  2 Per Share/Special Dividend - Rs 2 Per Share,Annual General Meeting/Dividend - Rs  2 Per Share/Special Dividend - Rs 2 Per Share
+value_mismatch,FINPIPE,DIVIDEND,2025-09-04,2025-09-04,3.6,2,Dividend - Rs 2 Per Share & Special Dividend - Rs 1.60 Per Share,Dividend - Rs 2 Per Share & Special Dividend - Rs 1.60 Per Share
+value_mismatch,FINPIPE,DIVIDEND,2026-09-11,2026-09-11,2.75,2.0,Dividend - Rs 2 Per Share & Special Dividend Re 0.75 Per Share,Dividend - Rs 2 Per Share & Special Dividend Re 0.75 Per Share
+missing_in_dev,FMCGIETF,SPLIT,2024-05-10,,0.1,,Inferred from price: 1:10 split,
+value_mismatch,FMGOETZE,DIVIDEND,2026-09-04,2026-09-04,94.0,7.5,Interim Dividend - Rs 7.50 Per Share & Special Dividend Rs 86.50 Per Share,Interim Dividend - Rs 7.50 Per Share & Special Dividend Rs 86.50 Per Share
+value_mismatch,FOODSIN,DIVIDEND,2023-09-01,2023-09-01,0.5,0.25,Annual General Meeting/Dividend - Re 0.25 Per Share/Special Dividend Re 0.25 Per Share,Annual General Meeting/Dividend - Re 0.25 Per Share/Special Dividend Re 0.25 Per Share
+value_mismatch,FOSECOIND,DIVIDEND,2023-05-17,2023-05-17,40.0,25,Annual General Meeting/Dividend - Rs 25 Per Share/ Special Dividend - Rs 15 Per Share,Annual General Meeting/Dividend - Rs 25 Per Share/ Special Dividend - Rs 15 Per Share
+value_mismatch,GATEWAY,DIVIDEND,2026-02-12,2026-02-12,2.0,0.75,Interim Dividend - Re 0.75 Per Share & Special Dividend Rs 1.25 Per Share,Interim Dividend - Re 0.75 Per Share & Special Dividend Rs 1.25 Per Share
+only_under_bse_in_dev,GENESYS,RIGHTS,2026-08-06,,,,Rights 3:5 @ Premium Rs 45/-,Right Issue of Equity Shares
+only_under_bse_in_dev,GENUSPOWER,DIVIDEND,2021-09-08,,0.5,,Annual General Meeting/Dividend - Rs 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,GENUSPOWER,DIVIDEND,2022-08-30,,0.25,,Annual General Meeting/Dividend - Re 0.25 Per Share,Dividend - Rs. - 0.2500
+only_under_bse_in_dev,GENUSPOWER,DIVIDEND,2023-09-21,,0.75,,Annual General Meeting/Dividend - Re 0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,GENUSPOWER,DIVIDEND,2024-09-23,,0.6,,Annual General Meeting/Dividend - Rs  0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,GENUSPOWER,DIVIDEND,2025-09-19,,2.45,,Dividend - Rs 2.45 Per Share,Final Dividend - Rs. - 2.4500
+only_under_bse_in_dev,GENUSPOWER,DIVIDEND,2026-09-18,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+value_mismatch,GESHIP,DIVIDEND,2023-08-14,2023-08-14,12.9,5.4,Interim Dividend - Rs 5.40 Per Share/ Special Dividend - Rs 7.50 Per Share,Interim Dividend - Rs 5.40 Per Share/ Special Dividend - Rs 7.50 Per Share
+value_mismatch,GHCL,DIVIDEND,2022-06-22,2022-06-22,15.0,10,Annual General Meeting/Dividend - Rs 10 Per Share/Special Dividend- Rs 5 Per Share,Annual General Meeting/Dividend - Rs 10 Per Share/Special Dividend- Rs 5 Per Share
+value_mismatch,GILLETTE,DIVIDEND,2024-02-08,2024-02-08,85.0,45,Interim Dividend - Rs 45 Per Share & Special Dividend - Rs 40 Per Share,Interim Dividend - Rs 45 Per Share & Special Dividend - Rs 40 Per Share
+value_mismatch,GILLETTE,DIVIDEND,2026-02-04,2026-02-04,180.0,120,Interim Dividend - Rs 120 Per Share/Special Dividend - Rs 60 Per Share,Interim Dividend - Rs 120 Per Share/Special Dividend - Rs 60 Per Share
+value_mismatch,GLAXO,DIVIDEND,2022-07-07,2022-07-07,90.0,30,Dividend - Rs 30  Per Share/Special Dividend- Rs 60 Per Share,Dividend - Rs 30  Per Share/Special Dividend- Rs 60 Per Share
+value_mismatch,GNA,DIVIDEND,2021-09-09,2021-09-09,5.0,2.5,Dividend - Rs 2.50 Per Share/ Special Dividend - Rs 2.50 Per Share,Dividend - Rs 2.50 Per Share/ Special Dividend - Rs 2.50 Per Share
+value_mismatch,GOCLCORP,DIVIDEND,2023-09-14,2023-09-14,10.0,5,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2022-08-11,,28.0,,Annual General Meeting/Dividend - Rs  28 Per Share,Dividend - Rs. - 28.0000
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2023-08-11,,44.0,,Annual General Meeting/Dividend - Rs  44 Per Share,Final Dividend - Rs. - 44.0000
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2024-08-23,,56.0,,Annual General Meeting / Dividend - Rs 56 Per Share,Final Dividend - Rs. - 56.0000
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2024-11-29,,35.0,,Interim Dividend - Rs 35 Per Share,Interim Dividend - Rs. - 35.0000
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2025-08-22,,60.0,,Dividend - Rs 60 Per Share,Final Dividend - Rs. - 60.0000
+only_under_bse_in_dev,GODFRYPHLP,BONUS,2025-09-16,,0.3333,,Bonus 2:1,Bonus issue 2:1
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2025-11-10,,17.0,,Interim Dividend - Rs 17 Per Share,Interim Dividend - Rs. - 17.0000
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2026-08-11,,33.0,,Dividend - Rs 33 Per Sh,Final Dividend - Rs. - 33.0000
+only_under_bse_in_dev,GODFRYPHLP,DIVIDEND,2026-11-12,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,GODREJPROP,DIVIDEND,2026-07-28,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+missing_in_dev,GOLDADD,SPLIT,2026-08-28,,0.1,,Inferred from price: 1:10 split,
+value_mismatch,GOODYEAR,DIVIDEND,2022-07-22,2022-07-22,100.0,20,Dividend - Rs 20 Per Share/Special Dividend- Rs 80 Per Share,Dividend - Rs 20 Per Share/Special Dividend- Rs 80 Per Share
+value_mismatch,GPIL,DIVIDEND,2024-08-16,2024-08-16,6.25,5,Dividend - Rs 5 Per Share/Special Dividend - Rs 1.25 Per Share,Dividend - Rs 5 Per Share/Special Dividend - Rs 1.25 Per Share
+only_under_bse_in_dev,GRANULES,DIVIDEND,2021-11-24,,0.25,,Interim Dividend - Rs 0.25 Per Share,Interim Dividend - Rs. - 0.2500
+only_under_bse_in_dev,GRANULES,DIVIDEND,2022-02-17,,0.25,,Interim Dividend - Rs 0.25 Per Share,Interim Dividend - Rs. - 0.2500
+only_under_bse_in_dev,GRANULES,DIVIDEND,2022-07-19,,0.75,,Annual General Meeting/Dividend - Rs 0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,GRANULES,DIVIDEND,2023-08-03,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,GRANULES,DIVIDEND,2024-07-30,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,GRANULES,DIVIDEND,2025-07-31,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,GRANULES,DIVIDEND,2026-07-30,,1.75,,Dividend - Rs 1.75 Per Share,Final Dividend - Rs. - 1.7500
+only_under_bse_in_dev,GRASIM,DIVIDEND,2022-08-11,,10.0,,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Special Dividend - Rs. - 5.0000
+only_under_bse_in_dev,GRASIM,DIVIDEND,2023-08-11,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,GRASIM,RIGHTS,2024-01-10,,,,Rights 6:179 @ Premium Rs 1810/-,Right Issue of Equity Shares
+only_under_bse_in_dev,GRASIM,DIVIDEND,2024-08-06,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,GRASIM,DIVIDEND,2025-08-12,,10.0,,Dividend - Rs 10 Per Share,Dividend - Rs. - 10.0000
+only_under_bse_in_dev,GRASIM,DIVIDEND,2026-08-07,,10.0,,Dividend - Rs 10 Per Share,Dividend - Rs. - 10.0000
+only_under_bse_in_dev,GRAVITA,DIVIDEND,2022-02-08,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,GRAVITA,DIVIDEND,2023-09-04,,4.35,,Dividend - Rs.4.35  Per Share,Final Dividend - Rs. - 4.3500
+only_under_bse_in_dev,GRAVITA,DIVIDEND,2024-05-14,,5.2,,Interim Dividend - Rs 5.20 Per Share,Interim Dividend - Rs. - 5.2000
+only_under_bse_in_dev,GRAVITA,DIVIDEND,2025-05-08,,6.35,,Interim Dividend - Rs 6.35 Per Share,Interim Dividend - Rs. - 6.3500
+only_under_bse_in_dev,GRAVITA,DIVIDEND,2026-11-03,,7.7,,Interim Dividend - Rs   7.70 Per Share,Interim Dividend - Rs. - 7.7000
+only_under_bse_in_dev,GREAVESCOT,DIVIDEND,2022-08-03,,0.2,,Dividend - Rs 0.20 Per Share,Final Dividend - Rs. - 0.2000
+only_under_bse_in_dev,GREAVESCOT,DIVIDEND,2023-08-03,,0.9,,Dividend - Rs 0.90 Per Share,Final Dividend - Rs. - 0.9000
+only_under_bse_in_dev,GREAVESCOT,DIVIDEND,2024-08-01,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,GREAVESCOT,DIVIDEND,2025-07-23,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,GREAVESCOT,DIVIDEND,2026-07-28,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,GREENPLY,DIVIDEND,2022-08-18,,0.5,,Annual General Meeting/Dividend - Rs 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,GREENPLY,DIVIDEND,2023-08-18,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,GREENPLY,DIVIDEND,2024-08-05,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,GREENPLY,DIVIDEND,2025-08-04,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,GREENPLY,DIVIDEND,2026-08-04,,0.5,,Dividend - Re 0.50  Per Share,Final Dividend - Rs. - 0.5000
+missing_in_dev,GROWWGOLD,SPLIT,2026-02-06,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,GROWWSLVR,SPLIT,2026-02-06,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,GSFC,DIVIDEND,2021-09-08,,2.2,,Annual General Meeting/Dividend - Rs 2.20 Per Share,Dividend - Rs. - 2.2000
+only_under_bse_in_dev,GSFC,DIVIDEND,2022-09-09,,2.5,,Annual General Meeting/Dividend - Rs 2.50 Per Share,Dividend - Rs. - 2.5000
+only_under_bse_in_dev,GSFC,DIVIDEND,2023-09-07,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Dividend - Rs. - 10.0000
+only_under_bse_in_dev,GSFC,DIVIDEND,2024-09-09,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,GSFC,DIVIDEND,2025-09-08,,5.0,,Dividend - Rs 5 Per Share,Dividend - Rs. - 5.0000
+only_under_bse_in_dev,GSFC,DIVIDEND,2026-09-11,,5.0,,Dividend - Rs 5 Per Share,Dividend - Rs. - 5.0000
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2021-09-08,,0.4,,Annual General Meeting/Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2021-11-16,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2022-09-19,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,GULPOLY,BONUS,2023-06-21,,0.8333,,Bonus 1:5,Bonus issue 1:5
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2023-09-22,,0.5,,Annual General Meeting//Dividend - Rs  0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2024-09-12,,0.3,,Dividend - Re 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2025-09-11,,0.3,,Dividend - Re 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,GULPOLY,DIVIDEND,2026-08-28,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2021-10-27,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2022-06-14,,4.5,,Annual General Meeting/Dividend - Rs 4.50 Per Share,Final Dividend - Rs. - 4.5000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2023-01-25,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2023-06-02,,4.5,,Annual General Meeting/Dividend - Rs 4.50 Per Share,Final Dividend - Rs. - 4.5000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2024-02-01,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2024-05-31,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2025-01-22,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2025-05-23,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2026-01-23,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,HAVELLS,DIVIDEND,2026-05-22,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+value_mismatch,HCLTECH,DIVIDEND,2025-01-17,2025-01-17,18.0,12,Interim Dividend - Rs 12 Per Share Special Dividend - Rs 6 Per Share,Interim Dividend - Rs 12 Per Share Special Dividend - Rs 6 Per Share
+only_under_bse_in_dev,HDFCBANK,DIVIDEND,2022-05-12,,15.5,,Dividend - Rs 15.50 Per Share,Final Dividend - Rs. - 15.5000
+only_under_bse_in_dev,HDFCBANK,DIVIDEND,2023-05-16,,19.0,,Dividend - Rs 19 Per Share,Final Dividend - Rs. - 19.0000
+only_under_bse_in_dev,HDFCBANK,DIVIDEND,2024-05-10,,19.5,,Dividend - Rs 19.50 Per Share,Final Dividend - Rs. - 19.5000
+only_under_bse_in_dev,HDFCBANK,DIVIDEND,2025-06-27,,22.0,,Dividend - Rs 22 Per Share,Dividend - Rs. - 22.0000
+only_under_bse_in_dev,HDFCBANK,DIVIDEND,2025-07-25,,5.0,,Special Dividend - Rs 5 Per Share,Special Dividend - Rs. - 5.0000
+only_under_bse_in_dev,HDFCBANK,BONUS,2025-08-26,,0.5,,Bonus 1:1,Bonus issue 1:1
+only_under_bse_in_dev,HDFCBANK,DIVIDEND,2026-06-19,,13.0,,Dividend - Rs 13 Per Share,Final Dividend - Rs. - 13.0000
+missing_in_dev,HDFCLOWVOL,SPLIT,2023-10-20,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCMID150,SPLIT,2023-10-20,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCMOMENT,SPLIT,2023-10-20,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCNEXT50,SPLIT,2023-10-20,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCNIF100,SPLIT,2023-10-20,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCNIFBAN,SPLIT,2024-02-02,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCNIFIT,SPLIT,2024-02-02,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCPVTBAN,SPLIT,2024-02-02,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HDFCSENSEX,SPLIT,2024-02-02,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,HEALTHADD,SPLIT,2026-07-03,,0.1,,Inferred from price: 1:10 split,
+value_mismatch,HEROMOTOCO,DIVIDEND,2024-02-21,2024-02-21,100.0,75,Interim Dividend - Rs 75 Per Share/ Special Dividend - Rs 25 Per Share,Interim Dividend - Rs 75 Per Share/ Special Dividend - Rs 25 Per Share
+value_mismatch,HGS,DIVIDEND,2021-09-20,2021-09-20,22.0,7,Annual General Meeting/Dividend - Rs 7 Per Share/Special Dividend - Rs 15 Per Share,Annual General Meeting/Dividend - Rs 7 Per Share/Special Dividend - Rs 15 Per Share
+only_under_bse_in_dev,HIKAL,DIVIDEND,2021-08-25,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2022-02-23,,1.2,,Interim Dividend - Rs 1.20 Per Share,Interim Dividend - Rs. - 1.2000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2022-09-14,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2023-02-14,,0.6,,Interim Dividend - Re 0.60 Per Share,Interim Dividend - Rs. - 0.6000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2023-09-18,,0.6,,Annual General Meeting/Dividend - Rs 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2024-02-20,,0.6,,Interim Dividend - Rs  0.60 Per Sh,Interim Dividend - Rs. - 0.6000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2024-09-04,,0.6,,Dividend - Re 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2025-02-07,,0.6,,Interim Dividend - Re 0.60 Per Share,Interim Dividend - Rs. - 0.6000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2025-09-02,,0.8,,Dividend - Rs 0.80 Per Share,Final Dividend - Rs. - 0.8000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2026-02-17,,0.2,,Interim Dividend - Re 0.20 Per Share,Interim Dividend - Rs. - 0.2000
+only_under_bse_in_dev,HIKAL,DIVIDEND,2026-09-04,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+value_mismatch,HINDUNILVR,DIVIDEND,2024-11-06,2024-11-06,29.0,19,Interim Dividend - Rs 19 Per Share/Special Dividend - Rs 10 Per Share,Interim Dividend - Rs 19 Per Share/Special Dividend - Rs 10 Per Share
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2021-12-14,,18.0,,Interim Dividend - Rs 18 Per Share,Interim Dividend - Rs. - 18.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2022-07-20,,21.0,,Interim Dividend- Rs 21 Per Share,Interim Dividend - Rs. - 21.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2022-11-23,,15.5,,Interim Dividend - Rs 15.50 Per Share,Interim Dividend - Rs. - 15.5000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2023-01-30,,13.0,,Interim Dividend - Rs 13 Per Share,Interim Dividend - Rs. - 13.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2023-03-29,,26.0,,Interim Dividend - Rs 26 Per Share,Interim Dividend - Rs. - 26.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2023-07-14,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2023-12-14,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2024-05-15,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2024-08-28,,19.0,,Interim Dividend - Rs 19 Per Share,Interim Dividend - Rs. - 19.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2025-06-17,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,HINDZINC,DIVIDEND,2026-04-30,,11.0,,Interim Dividend - Rs 11 Per Share,Interim Dividend - Rs. - 11.0000
+only_under_bse_in_dev,HUDCO,DIVIDEND,2021-09-16,,1.425,,Dividend - Rs 1.425 Per Sh,Final Dividend - Rs. - 1.4250
+only_under_bse_in_dev,HUDCO,DIVIDEND,2022-03-29,,0.75,,Interim Dividend - Rs 0.75 Per Share,Interim Dividend - Rs. - 0.7500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2022-09-15,,2.75,,Dividend - Rs 2.75 Per Share,Final Dividend - Rs. - 2.7500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2023-03-21,,0.75,,Interim Dividend - Re 0.75 Per Share,Interim Dividend - Rs. - 0.7500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2023-09-08,,3.1,,Dividend - Rs 3.10 Per Share,Final Dividend - Rs. - 3.1000
+only_under_bse_in_dev,HUDCO,DIVIDEND,2024-03-28,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,HUDCO,DIVIDEND,2024-09-13,,2.65,,Dividend - Rs 2.65 Per Share,Final Dividend - Rs. - 2.6500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2025-01-30,,2.05,,Interim Dividend - Rs 2.05 Per Share,Interim Dividend - Rs. - 2.0500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2025-03-13,,1.05,,Interim Dividend - Rs 1.05 Per Share,Interim Dividend - Rs. - 1.0500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2025-08-14,,1.15,,Interim Dividend - Rs 1.15 Per Share,Interim Dividend - Rs. - 1.1500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2025-09-08,,1.05,,Dividend - Re 1.05 Per Share,Final Dividend - Rs. - 1.0500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2025-11-19,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,HUDCO,DIVIDEND,2026-02-06,,1.15,,Interim Dividend - Rs 1.15 Per Share,Interim Dividend - Rs. - 1.1500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2026-03-27,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2026-07-31,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,HUDCO,DIVIDEND,2026-08-17,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,HUDCO,DIVIDEND,2026-11-11,,1.35,,Interim Dividend - Rs 1.35 Per Share,Interim Dividend - Rs. - 1.3500
+only_under_bse_in_dev,ICICIBANK,DIVIDEND,2022-08-08,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,ICICIBANK,DIVIDEND,2023-08-09,,8.0,,Dividend - Rs 8 Per Share,Final Dividend - Rs. - 8.0000
+only_under_bse_in_dev,ICICIBANK,DIVIDEND,2024-08-12,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,ICICIBANK,DIVIDEND,2025-08-12,,11.0,,Dividend - Rs 11 Per Share,Dividend - Rs. - 11.0000
+only_under_bse_in_dev,ICICIBANK,DIVIDEND,2026-08-03,,12.0,,Dividend - Rs 12 Per Share,Dividend - Rs. - 12.0000
+only_under_bse_in_dev,ICIL,DIVIDEND,2021-08-26,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,ICIL,DIVIDEND,2022-09-19,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ICIL,DIVIDEND,2023-08-11,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ICIL,DIVIDEND,2024-07-24,,2.2,,Annual General Meeting/Dividend - Rs 2.20 Per Share,Final Dividend - Rs. - 2.2000
+only_under_bse_in_dev,ICIL,DIVIDEND,2025-08-11,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,ICIL,DIVIDEND,2026-08-17,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+value_mismatch,ICRA,DIVIDEND,2023-07-28,2023-07-28,130.0,40,Annual General Meeting/Dividend - Rs 40 Per Share/Special Dividend - Rs 90 Per Share,Annual General Meeting/Dividend - Rs 40 Per Share/Special Dividend - Rs 90 Per Share
+value_mismatch,ICRA,DIVIDEND,2026-07-23,2026-07-23,105.0,70.0,Dividend - Rs 70 Per Share/Special Dividend - Rs 35 Per Share,Dividend - Rs 70 Per Share/Special Dividend - Rs 35 Per Share
+value_mismatch,INDIAMART,DIVIDEND,2025-06-06,2025-06-06,50.0,30,Dividend - Rs 30 Per Share/Special Dividend - Rs 20 Per Share,Dividend - Rs 30 Per Share/Special Dividend - Rs 20 Per Share
+value_mismatch,INDIAMART,DIVIDEND,2026-06-19,2026-06-19,60.0,30.0,Dividend - Rs 30 Per Share/ Special Dividend - Rs 30 Per Share,Dividend - Rs 30 Per Share/ Special Dividend - Rs 30 Per Share
+only_under_bse_in_dev,INDIANHUME,DIVIDEND,2022-07-14,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Dividend - Rs. - 2.0000
+only_under_bse_in_dev,INDIANHUME,DIVIDEND,2023-07-21,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,INDIANHUME,DIVIDEND,2024-07-19,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,INDIANHUME,DIVIDEND,2025-07-18,,5.8,,Dividend - Rs 1.80 Per Share/ Special Dividend - Rs 4 Per Share,Final Dividend - Rs. - 1.8000
+only_under_bse_in_dev,INDIANHUME,DIVIDEND,2026-07-17,,5.0,,Dividend - Rs 2 Per Share/Special Dividend - Rs 3 Per Share,Dividend - Rs. - 2.0000
+value_mismatch,INDOBORAX,DIVIDEND,2026-07-21,2026-07-21,40.0,10.0,Dividend - Rs 10 Per Share/Special Dividend - Rs 30 Per Share,Dividend - Rs 10 Per Share/Special Dividend - Rs 30 Per Share
+only_under_bse_in_dev,INDOCO,DIVIDEND,2021-09-17,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,INDOCO,DIVIDEND,2022-09-14,,2.25,,Annual General Meeting/Dividend - Rs  1.50 Per Share/Special Dividend- Rs 0.75 Per Share,Special Dividend - Rs. - 0.7500
+only_under_bse_in_dev,INDOCO,DIVIDEND,2023-09-18,,2.25,,Annual General Meeting/Dividend - Rs 2.25 Per Share,Final Dividend - Rs. - 2.2500
+only_under_bse_in_dev,INDOCO,DIVIDEND,2024-09-19,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,INDOCO,DIVIDEND,2025-09-04,,0.2,,Dividend - Re 0.20 Per Share,Final Dividend - Rs. - 0.2000
+only_under_bse_in_dev,INDOCO,DIVIDEND,2026-09-10,,0.2,,Dividend - Re 0.20 Per Share,Final Dividend - Rs. - 0.2000
+value_mismatch,INFOBEAN,DIVIDEND,2026-08-06,2026-08-06,1.0,0.5,Dividend - Re 0.50 Per Share & Special Dividend - Re 0.50 Per Share,Dividend - Re 0.50 Per Share & Special Dividend - Re 0.50 Per Share
+value_mismatch,INFY,DIVIDEND,2024-05-31,2024-05-31,28.0,8,Annual General Meeting/Special Dividend - Rs 8 Per Share /Dividend - Rs 20 Per Share,Annual General Meeting/Special Dividend - Rs 8 Per Share /Dividend - Rs 20 Per Share
+value_mismatch,INGERRAND,DIVIDEND,2022-11-22,2022-11-22,30.0,7,Interim Dividend - Rs 7 Per Share & Special Dividend - Rs 23 Per Share,Interim Dividend - Rs 7 Per Share & Special Dividend - Rs 23 Per Share
+value_mismatch,INTELLECT,DIVIDEND,2025-07-18,2025-07-18,7.0,4,Annual General Meeting /Dividend - Rs 4 Per Share & Special Dividend - Rs 3 Per Share,Annual General Meeting /Dividend - Rs 4 Per Share & Special Dividend - Rs 3 Per Share
+value_mismatch,INTELLECT,DIVIDEND,2026-07-24,2026-07-24,7.0,4.0,Dividend - Rs 4 Per Share/Special Dividend - Rs 3 Per Share,Dividend - Rs 4 Per Share/Special Dividend - Rs 3 Per Share
+only_under_bse_in_dev,IREDA,DIVIDEND,2026-04-02,,0.6,,Interim Dividend - Re 0.60 Per Share,Interim Dividend - Rs. - 0.6000
+only_under_bse_in_dev,IREDA,DIVIDEND,2026-09-11,,0.75,,Dividend - Re 0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,IRFC,DIVIDEND,2021-11-10,,0.77,,Interim Dividend - Rs 0.77 Per Share,Interim Dividend - Rs. - 0.7700
+only_under_bse_in_dev,IRFC,DIVIDEND,2022-09-15,,0.63,,Dividend - Re 0.63 Per Share,Final Dividend - Rs. - 0.6300
+only_under_bse_in_dev,IRFC,DIVIDEND,2022-11-17,,0.8,,Interim Dividend - Re 0.80 Per Share,Interim Dividend - Rs. - 0.8000
+only_under_bse_in_dev,IRFC,DIVIDEND,2023-09-15,,0.7,,Dividend - Re 0.70 Per Share,Final Dividend - Rs. - 0.7000
+only_under_bse_in_dev,IRFC,DIVIDEND,2023-11-10,,0.8,,Interim Dividend - Re 0.80 Per Share,Interim Dividend - Rs. - 0.8000
+only_under_bse_in_dev,IRFC,DIVIDEND,2024-08-22,,0.7,,Dividend - Rs 0.70 Per Share,Final Dividend - Rs. - 0.7000
+only_under_bse_in_dev,IRFC,DIVIDEND,2024-11-12,,0.8,,Interim Dividend - Re 0.80 Per Share,Interim Dividend - Rs. - 0.8000
+only_under_bse_in_dev,IRFC,DIVIDEND,2025-03-21,,0.8,,Interim Dividend - Re 0.80 Per Share,Interim Dividend - Rs. - 0.8000
+only_under_bse_in_dev,IRFC,DIVIDEND,2025-10-24,,1.05,,Interim Dividend - Rs 1.05 Per Share,Interim Dividend - Rs. - 1.0500
+only_under_bse_in_dev,IRFC,DIVIDEND,2026-03-13,,1.05,,Interim Dividend - Rs 1.05 Per Share,Interim Dividend - Rs. - 1.0500
+only_under_bse_in_dev,IRFC,DIVIDEND,2026-10-23,,1.15,,Interim Dividend - Rs 1.15 Per Share,Interim Dividend - Rs. - 1.1500
+value_mismatch,ITC,DIVIDEND,2023-05-30,2023-05-30,9.5,6.75,Dividend - Rs 6.75 Per Share /Special Dividend - Rs 2.75 Per Share,Dividend - Rs 6.75 Per Share /Special Dividend - Rs 2.75 Per Share
+missing_in_dev,ITIETF,SPLIT,2022-09-01,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,IVZINGOLD,SPLIT,2026-04-30,,0.01,,Inferred from price: 1:100 split,
+missing_in_dev,IVZINNIFTY,SPLIT,2026-07-31,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,J&KBANK,DIVIDEND,2023-08-17,,0.5,,Annual General Meeting/Dividend - Rs  0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,J&KBANK,DIVIDEND,2024-08-09,,2.15,,Annual General Meeting/Dividend - Rs 2.15 Per Share,Final Dividend - Rs. - 2.1500
+only_under_bse_in_dev,J&KBANK,DIVIDEND,2025-08-19,,2.15,,Dividend - Rs 2.15 Per Share,Dividend - Rs. - 2.1500
+value_mismatch,JAGRAN,DIVIDEND,2026-06-05,2026-06-05,10.0,7.0,Interim Dividend - Rs 7 Per Share & Special Dividend Rs 3 Per Share,Interim Dividend - Rs 7 Per Share & Special Dividend Rs 3 Per Share
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2021-09-14,,0.5,,Annual General Meeting/Dividend - Rs 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2021-11-22,,0.5,,Interim Dividend - Rs 0.50 Per Share,Interim Dividend - Rs. - 0.5000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2022-08-11,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2022-11-14,,0.8,,Interim Dividend - Rs  0.80 Per Share,Interim Dividend - Rs. - 0.8000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2023-07-21,,1.1,,Annual General Meeting/Dividend - Rs  1.10 Per Share,Final Dividend - Rs. - 1.1000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2023-11-17,,1.1,,Interim Dividend - Rs 1.10 Per Share,Interim Dividend - Rs. - 1.1000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2024-08-29,,1.3,,Annual General Meeting/Dividend - Rs 1.30 Per Share,Final Dividend - Rs. - 1.3000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2024-11-28,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2025-09-18,,1.1,,Dividend - Rs 1.10 Per Share,Final Dividend - Rs. - 1.1000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2025-11-19,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2026-09-22,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,JAMNAAUTO,DIVIDEND,2026-11-20,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+value_mismatch,JASH,DIVIDEND,2023-09-22,2023-09-22,6.0,4,Annual General Meeting/Dividend - Rs 4 Per Share/Special Dividend Rs 2 Per Share,Annual General Meeting/Dividend - Rs 4 Per Share/Special Dividend Rs 2 Per Share
+value_mismatch,JAYAGROGN,DIVIDEND,2024-07-12,2024-07-12,7.5,5,Dividend - Rs 5 Per Share & Special Dividend - Rs 2.5 Per Share,Dividend - Rs 5 Per Share & Special Dividend - Rs 2.5 Per Share
+only_under_bse_in_dev,JAYSREETEA,DIVIDEND,2025-08-05,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,JBMA,DIVIDEND,2021-09-22,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,JBMA,SPLIT,2022-02-21,,0.4,,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share,Stock  Split From Rs.5/- to Rs.2/-
+only_under_bse_in_dev,JBMA,DIVIDEND,2022-09-16,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,JBMA,DIVIDEND,2023-09-08,,1.3,,Annual General Meeting/Dividend - Rs 1.30 Per Share,Final Dividend - Rs. - 1.3000
+only_under_bse_in_dev,JBMA,DIVIDEND,2024-09-05,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,JBMA,SPLIT,2025-01-31,,0.5,,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share,Stock  Split From Rs.2/- to Rs.1/-
+only_under_bse_in_dev,JBMA,DIVIDEND,2025-08-26,,0.85,,Dividend - Rs 0.85 Per Share,Final Dividend - Rs. - 0.8500
+only_under_bse_in_dev,JBMA,DIVIDEND,2026-09-09,,0.85,,Dividend - Re 0.85 Per Share,Final Dividend - Rs. - 0.8500
+value_mismatch,JKCEMENT,DIVIDEND,2024-07-09,2024-07-09,20.0,15,Annual General Meeting/Dividend - Rs 15 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 15 Per Share/Special Dividend - Rs 5 Per Share
+only_under_bse_in_dev,JKIL,DIVIDEND,2021-09-13,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Dividend - Rs. - 1.0000
+only_under_bse_in_dev,JKIL,DIVIDEND,2022-09-08,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Dividend - Rs. - 3.0000
+only_under_bse_in_dev,JKIL,DIVIDEND,2023-09-14,,3.5,,Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,JKIL,DIVIDEND,2024-09-17,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,JKIL,DIVIDEND,2025-09-16,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,JKIL,DIVIDEND,2026-09-15,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2021-08-18,,2.0,,Dividend - Rs 2 Per Sh,Dividend - Rs. - 2.0000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2022-08-18,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Dividend - Rs. - 1.5000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2023-07-27,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Dividend - Rs. - 2.0000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2024-02-16,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2024-07-26,,3.5,,Annual General Meeting/Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2025-07-31,,3.0,,Dividend - Rs 3 Per Share,Dividend - Rs. - 3.0000
+only_under_bse_in_dev,JKTYRE,DIVIDEND,2026-07-30,,4.0,,Dividend - Rs 4 Per Share,Dividend - Rs. - 4.0000
+value_mismatch,JMA,DIVIDEND,2026-08-18,2026-08-18,3.0,2.0,Dividend - Rs 2 Per Share & Special Dividend Re 1 Per Share,Dividend - Rs 2 Per Share & Special Dividend Re 1 Per Share
+only_under_bse_in_dev,KABRAEXTRU,DIVIDEND,2022-09-14,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,KABRAEXTRU,DIVIDEND,2023-07-14,,3.5,,Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,KABRAEXTRU,DIVIDEND,2024-07-12,,3.5,,Annual General Meeting/Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,KABRAEXTRU,DIVIDEND,2025-07-09,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2021-11-02,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2022-09-15,,3.0,,Annual General Meeting/Dividend - Rs  3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2023-02-08,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2023-09-05,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2023-11-02,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2024-08-30,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2024-11-04,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2025-09-12,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2025-10-24,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2026-09-21,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,KAJARIACER,DIVIDEND,2026-10-29,,12.0,,Interim Dividend - Rs 12 Per Share,Interim Dividend - Rs. - 12.0000
+only_under_bse_in_dev,KANANIIND,BONUS,2024-01-30,,0.5,,Bonus 1:1,Bonus issue 1:1
+only_under_bse_in_dev,KANSAINER,DIVIDEND,2021-11-08,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,KANSAINER,DIVIDEND,2022-06-08,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,KANSAINER,DIVIDEND,2023-05-25,,2.7,,Annual General Meeting/Dividend - Rs 2.70 Per Share,Final Dividend - Rs. - 2.7000
+only_under_bse_in_dev,KANSAINER,BONUS,2023-07-04,,0.6667,,Bonus 1:2,Bonus issue 1:2
+only_under_bse_in_dev,KANSAINER,DIVIDEND,2024-06-21,,3.75,,Annual General Meeting/Special Dividend - Rs 1.25 Per Share/ Dividend - Rs 2.50 Per Share,Special Dividend - Rs. - 1.2500
+only_under_bse_in_dev,KANSAINER,DIVIDEND,2025-06-23,,2.5,,Dividend - Rs 2.50 Per Share/Special Dividend - 1.25 Per Share,Special Dividend - Rs. - 1.2500
+only_under_bse_in_dev,KANSAINER,DIVIDEND,2026-06-29,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KARURVYSYA,DIVIDEND,2022-07-19,,1.6,,Annual General Meeting/Dividend - Rs 1.60 Per Share,Dividend - Rs. - 1.6000
+only_under_bse_in_dev,KARURVYSYA,DIVIDEND,2023-08-07,,2.0,,Dividend - Rs 2 Per Share,Dividend - Rs. - 2.0000
+only_under_bse_in_dev,KARURVYSYA,DIVIDEND,2024-08-01,,2.4,,Dividend - Rs 2.40 Per Share,Dividend - Rs. - 2.4000
+only_under_bse_in_dev,KARURVYSYA,DIVIDEND,2025-08-07,,2.6,,Dividend - Rs 2.60 Per Share,Dividend - Rs. - 2.6000
+only_under_bse_in_dev,KARURVYSYA,BONUS,2025-08-26,,0.8333,,Bonus 1:5,Bonus issue 1:5
+only_under_bse_in_dev,KARURVYSYA,DIVIDEND,2026-07-24,,2.6,,Dividend - Rs 2.60 Per Share,Dividend - Rs. - 2.6000
+only_under_bse_in_dev,KCP,DIVIDEND,2021-08-26,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Dividend - Rs. - 2.0000
+only_under_bse_in_dev,KCP,DIVIDEND,2022-08-02,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,KCP,DIVIDEND,2023-08-10,,0.1,,Annual General Meeting/Dividend - Re 0.10 Per Share,Final Dividend - Rs. - 0.1000
+only_under_bse_in_dev,KCP,DIVIDEND,2024-08-14,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Dividend - Rs. - 1.0000
+only_under_bse_in_dev,KCP,DIVIDEND,2025-08-04,,0.25,,Dividend - Rs 0.25 Per Share,Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KCP,DIVIDEND,2026-07-27,,0.5,,Dividend - Re 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,KCP,DIVIDEND,2026-08-12,,0.5,,Interim Dividend - Re 0.50 Per Share,Interim Dividend - Rs. - 0.5000
+only_under_bse_in_dev,KEC,DIVIDEND,2022-06-15,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,KEC,DIVIDEND,2023-07-25,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,KEC,DIVIDEND,2024-08-09,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,KEC,DIVIDEND,2025-07-25,,5.5,,Dividend - Rs 5.50 Per Share,Final Dividend - Rs. - 5.5000
+only_under_bse_in_dev,KEC,DIVIDEND,2026-08-07,,5.5,,Dividend - Rs 5.50 Per Share,Final Dividend - Rs. - 5.5000
+only_under_bse_in_dev,KJMCFIN,DIVIDEND,2026-09-21,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,KNRCON,DIVIDEND,2021-09-21,,0.25,,Dividend - Rs 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KNRCON,DIVIDEND,2022-09-21,,0.25,,Annual General Meeting/Dividend - Re 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KNRCON,DIVIDEND,2023-09-22,,0.25,,Dividend - Re 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KNRCON,DIVIDEND,2024-09-17,,0.25,,Dividend - Re 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KNRCON,DIVIDEND,2025-09-15,,0.25,,Dividend - Re 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KNRCON,DIVIDEND,2026-09-15,,0.25,,Dividend - Re 0.25 Per Share,Final Dividend - Rs. - 0.2500
+only_under_bse_in_dev,KOTAKBANK,DIVIDEND,2022-08-11,,1.1,,Dividend - Rs 1.10 Per Share,Dividend - Rs. - 1.1000
+only_under_bse_in_dev,KOTAKBANK,DIVIDEND,2023-08-04,,1.5,,Dividend - Rs 1.50 Per Sh,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,KOTAKBANK,DIVIDEND,2024-07-19,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,KOTAKBANK,DIVIDEND,2025-07-18,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KOTAKBANK,SPLIT,2026-01-14,,0.2,,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,Stock  Split From Rs.5/- to Rs.1/-
+only_under_bse_in_dev,KOTAKBANK,DIVIDEND,2026-07-17,,0.65,,Dividend - Rs 0.65 Per Share,Final Dividend - Rs. - 0.6500
+value_mismatch,KOVAI,DIVIDEND,2022-08-25,2022-08-25,6.0,3,Annual General Meeting/Dividend - Rs 3 Per Share/Special Dividend Rs 3 Per Share,Annual General Meeting/Dividend - Rs 3 Per Share/Special Dividend Rs 3 Per Share
+value_mismatch,KOVAI,DIVIDEND,2023-08-11,2023-08-11,10.0,5,Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share
+value_mismatch,KPIGREEN,DIVIDEND,2026-09-22,2026-09-22,0.4,0.25,Dividend - Rs 0.25 Per Share/Special Dividend - Re 0.15 Per Share,Dividend - Rs 0.25 Per Share/Special Dividend - Re 0.15 Per Share
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2021-09-01,,0.75,,Dividend - Rs 0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,KPRMILL,SPLIT,2021-09-24,,0.2,,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,Stock  Split From Rs.5/- to Rs.1/-
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2022-08-11,,0.15,,Annual General Meeting/Dividend - Rs  0.15 Per Share,Final Dividend - Rs. - 0.1500
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2023-02-14,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2023-07-21,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2024-02-13,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2024-07-15,,2.5,,Annual General Meeting/Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2025-02-07,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2025-07-23,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2026-02-13,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KPRMILL,DIVIDEND,2026-07-20,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,KSCL,DIVIDEND,2021-11-25,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,KSCL,DIVIDEND,2022-08-25,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,KSCL,DIVIDEND,2023-11-20,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,KSCL,DIVIDEND,2024-11-26,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,KSCL,DIVIDEND,2025-11-12,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,KSCL,DIVIDEND,2026-11-06,,5.0,,Interim Dividend - Rs  5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,KSE,DIVIDEND,2026-08-21,,7.5,,Dividend - Rs 7.50 Per Share,Final Dividend - Rs. - 7.5000
+missing_in_dev,KSHITIJPOL,SPLIT,2022-10-27,,0.2,,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,
+missing_in_dev,KSHITIJPOL,RIGHTS,2024-06-18,,,,Rights 4:5 @ Premium Rs 4.40/-,
+missing_in_dev,KSHITIJPOL,RIGHTS,2026-08-19,,,,Rights 2:5 @ Premium Rs 1.17/-,
+value_mismatch,LALPATHLAB,DIVIDEND,2023-08-11,2023-08-11,12.0,6,Dividend - Rs 6 Per Share ; Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs 6 Per Share
+only_under_bse_in_dev,LAMBODHARA,DIVIDEND,2021-09-01,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Dividend - Rs. - 1.0000
+only_under_bse_in_dev,LAMBODHARA,DIVIDEND,2022-08-30,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Dividend - Rs. - 1.5000
+only_under_bse_in_dev,LAMBODHARA,DIVIDEND,2023-09-14,,0.75,,Annual General Meeting/Dividend - Rs  0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,LAMBODHARA,DIVIDEND,2024-09-09,,0.5,,Annual General Meeting/Dividend - Re 0.5 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,LAMBODHARA,DIVIDEND,2025-09-15,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,LAMBODHARA,DIVIDEND,2026-09-22,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+value_mismatch,LANCORHOL,DIVIDEND,2026-09-21,2026-09-21,0.3,0.2,Dividend - Re 0.20 Per Share/Special Dividend - Re 0.10 Per Share,Dividend - Re 0.20 Per Share/Special Dividend - Re 0.10 Per Share
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2021-09-16,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2022-02-03,,1.5,,Interim Dividend - Rs  1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2022-09-21,,0.8,,Annual General Meeting/Dividend - Re 0.80 Per Share,Dividend - Rs. - 0.8000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2022-11-18,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2023-09-21,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2024-09-23,,10.0,,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Dividend - Rs. - 10.0000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2025-08-07,,7.5,,Dividend - Rs 7.50 Per Share,Final Dividend - Rs. - 7.5000
+only_under_bse_in_dev,LAOPALA,DIVIDEND,2026-08-20,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+value_mismatch,LFIC,DIVIDEND,2024-08-14,2024-08-14,4.0,3.4,Annual General Meeting/Dividend - Rs 3.4 Per Share/Special Dividend - Re 0.60 Per Share,Annual General Meeting/Dividend - Rs 3.4 Per Share/Special Dividend - Re 0.60 Per Share
+only_under_bse_in_dev,LICHSGFIN,DIVIDEND,2021-09-16,,8.5,,Annual General Meeting/Dividend - Rs 8.50 Per Share,Dividend - Rs. - 8.5000
+only_under_bse_in_dev,LICHSGFIN,DIVIDEND,2022-09-19,,8.5,,Annual General Meeting/Dividend - Rs 8.50 Per Share,Dividend - Rs. - 8.5000
+only_under_bse_in_dev,LICHSGFIN,DIVIDEND,2023-08-18,,8.5,,Annual General Meeting/Dividend - Rs  8.50 Per Share,Final Dividend - Rs. - 8.5000
+only_under_bse_in_dev,LICHSGFIN,DIVIDEND,2024-08-23,,9.0,,Annual General Meeting/Dividend - Rs 9 Per Share,Final Dividend - Rs. - 9.0000
+only_under_bse_in_dev,LICHSGFIN,DIVIDEND,2025-08-22,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,LICHSGFIN,DIVIDEND,2026-08-21,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+missing_in_dev,LICMFGOLD,SPLIT,2026-03-06,,0.01,,Inferred from price: 1:100 split,
+value_mismatch,LINDEINDIA,DIVIDEND,2022-06-01,2022-06-01,13.5,3.5,Annual General Meeting/Dividend - Rs 3.50 Per Share/Special Dividend - Rs 10 Per Share,Annual General Meeting/Dividend - Rs 3.50 Per Share/Special Dividend - Rs 10 Per Share
+value_mismatch,LINDEINDIA,DIVIDEND,2023-08-10,2023-08-10,12.0,4.5,Annual General Meeting/Dividend - Rs 4.50 Per Share/Special Dividend -Rs 7.50 Per Share,Annual General Meeting/Dividend - Rs 4.50 Per Share/Special Dividend -Rs 7.50 Per Share
+value_mismatch,LINDEINDIA,DIVIDEND,2024-08-05,2024-08-05,12.0,4,Annual General Meeting/Dividend - Rs 4 Per Share/ Special Dividend - Rs 8 Per Share,Annual General Meeting/Dividend - Rs 4 Per Share/ Special Dividend - Rs 8 Per Share
+value_mismatch,LINDEINDIA,DIVIDEND,2025-08-07,2025-08-07,12.0,4.5,Dividend - Rs 4.50 Per Share & Special Dividend - Rs 7.50 Per Share,Dividend - Rs 4.50 Per Share & Special Dividend - Rs 7.50 Per Share
+missing_in_dev,LOWVOLIETF,SPLIT,2024-03-01,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,LUPIN,DIVIDEND,2022-07-14,,4.0,,Dividend - Rs  4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,LUPIN,DIVIDEND,2023-07-14,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,LUPIN,DIVIDEND,2024-07-16,,8.0,,Dividend - Rs 8 Per Share,Final Dividend - Rs. - 8.0000
+only_under_bse_in_dev,LUPIN,DIVIDEND,2025-07-25,,12.0,,Dividend - Rs 12 Per Share,Final Dividend - Rs. - 12.0000
+only_under_bse_in_dev,LUPIN,DIVIDEND,2026-07-17,,18.0,,Dividend - Rs 18 Per Share,Final Dividend - Rs. - 18.0000
+only_under_bse_in_dev,LUXIND,DIVIDEND,2021-11-10,,12.0,,Interim Dividend - Rs 12 Per Share,Interim Dividend - Rs. - 12.0000
+only_under_bse_in_dev,LUXIND,DIVIDEND,2023-09-22,,5.0,,Annual General Meeting/Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,LUXIND,DIVIDEND,2024-09-19,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,LUXIND,DIVIDEND,2025-09-15,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,LUXIND,DIVIDEND,2026-09-18,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,M&MFIN,DIVIDEND,2022-07-20,,3.6,,Annual General Meeting/Dividend - Rs 3.60 Per Share,Dividend - Rs. - 3.6000
+only_under_bse_in_dev,M&MFIN,DIVIDEND,2023-07-21,,6.0,,Annual General Meeting/Dividend - Rs  6 Per Share,Dividend - Rs. - 6.0000
+only_under_bse_in_dev,M&MFIN,DIVIDEND,2024-07-16,,6.3,,Annual General Meeting/Dividend - Rs 6.30 Per Share,Final Dividend - Rs. - 6.3000
+only_under_bse_in_dev,M&MFIN,RIGHTS,2025-05-14,,,,Rights 1:8 @ Premium Rs 192/-,Right Issue of Equity Shares
+only_under_bse_in_dev,M&MFIN,DIVIDEND,2025-07-15,,6.5,,Dividend - Rs 6.50 Per Share,Final Dividend - Rs. - 6.5000
+only_under_bse_in_dev,M&MFIN,DIVIDEND,2026-07-13,,7.5,,Dividend - Rs 7.50 Per Share,Final Dividend - Rs. - 7.5000
+value_mismatch,MAGADSUGAR,DIVIDEND,2024-07-25,2024-07-25,15.0,10,Annual General Meeting/Dividend - Rs 10 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 10 Per Share/Special Dividend - Rs 5 Per Share
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2021-10-13,,1.26,,Interim Dividend - Rs 1.26 Per Share,Interim Dividend - Rs. - 1.2600
+only_under_bse_in_dev,MANINFRA,BONUS,2021-11-17,,0.6667,,Bonus 1:2,Bonus issue 1:2
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2022-11-21,,0.9,,Interim Dividend - Re 0.90 Per Share,Interim Dividend - Rs. - 0.9000
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2023-05-19,,0.36,,Interim Dividend - Re 0.36 Per Share,Interim Dividend - Rs. - 0.3600
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2023-08-10,,0.36,,Interim Dividend - Rs 0.36 Per Sh,Interim Dividend - Rs. - 0.3600
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2023-11-17,,0.36,,Interim Dividend - Re 0.36 Per Share,Interim Dividend - Rs. - 0.3600
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2024-02-15,,0.54,,Interim Dividend - Rs 0.54 Per Share,Interim Dividend - Rs. - 0.5400
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2024-08-19,,0.45,,Interim Dividend - Re 0.45 Per Share,Interim Dividend - Rs. - 0.4500
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2025-02-12,,0.45,,Interim Dividend - Re 0.45 Per Sh,Interim Dividend - Rs. - 0.4500
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2025-05-27,,0.45,,Interim Dividend - Re 0.45 Per Share,Interim Dividend - Rs. - 0.4500
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2025-11-18,,0.45,,Interim Dividend - Re 0.45 Per Share,Interim Dividend - Rs. - 0.4500
+only_under_bse_in_dev,MANINFRA,DIVIDEND,2026-05-19,,0.72,,Interim Dividend - Rs 0.72 Per Share,Interim Dividend - Rs. - 0.7200
+missing_in_dev,MARINE,DIVIDEND,2021-09-20,,0.2,,Annual General Meeting/Dividend - Rs 0.20 Per Share,
+missing_in_dev,MARINE,DIVIDEND,2024-09-20,,0.2,,Dividend - Re 0.2 Per Share,
+missing_in_dev,MARINE,DIVIDEND,2025-09-12,,0.3,,Dividend - Rs 0.30 Per Share,
+missing_in_dev,MARINE,DIVIDEND,2026-09-11,,0.3,,Dividend - Re 0.30 Per Share,
+only_under_bse_in_dev,MAYURUNIQ,DIVIDEND,2022-07-07,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MAYURUNIQ,DIVIDEND,2023-08-24,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MAYURUNIQ,DIVIDEND,2024-08-23,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,MAYURUNIQ,DIVIDEND,2025-08-22,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,MAYURUNIQ,DIVIDEND,2026-08-21,,6.0,,Dividend - Rs 6 Per Sh,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,MENONBE,DIVIDEND,2021-10-27,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MENONBE,DIVIDEND,2022-07-27,,2.0,,Interim Dividend- Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MENONBE,DIVIDEND,2023-07-24,,2.25,,Interim Dividend - Rs  2.25 Per Share,Interim Dividend - Rs. - 2.2500
+only_under_bse_in_dev,MENONBE,DIVIDEND,2024-07-26,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MENONBE,DIVIDEND,2025-07-31,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MENONBE,DIVIDEND,2026-07-22,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+value_mismatch,METROBRAND,DIVIDEND,2025-03-07,2025-03-07,17.5,3,Interim Dividend - Rs 3 Per Share & Special Dividend - Rs 14.50 Per Share,Interim Dividend - Rs 3 Per Share & Special Dividend - Rs 14.50 Per Share
+missing_in_dev,MIDCAP,SPLIT,2026-02-27,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,MIDCAPIETF,SPLIT,2024-05-10,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,MIDQ50ADD,SPLIT,2026-07-03,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,MIDSELIETF,SPLIT,2024-05-10,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2022-02-15,,0.3,,Interim Dividend - Rs 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2022-07-21,,0.7,,Dividend - Rs 0.70 Per Share,Final Dividend - Rs. - 0.7000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2023-02-17,,0.4,,Interim Dividend - Re 0.40 Per Share,Interim Dividend - Rs. - 0.4000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2023-07-21,,0.8,,Dividend - Rs 0.80 Per Share,Final Dividend - Rs. - 0.8000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2024-02-14,,0.5,,Interim Dividend - Re 0.50 Per Share,Interim Dividend - Rs. - 0.5000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2024-08-07,,0.9,,Dividend - Re 0.90 Per Share,Final Dividend - Rs. - 0.9000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2025-02-12,,0.5,,Interim Dividend - Re 0.50 Per Share,Interim Dividend - Rs. - 0.5000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2025-08-14,,0.9,,Dividend - Rs 0.90 Per Share,Final Dividend - Rs. - 0.9000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2026-02-13,,0.6,,Interim Dividend - Re 0.60 Per Share,Interim Dividend - Rs. - 0.6000
+only_under_bse_in_dev,MINDACORP,DIVIDEND,2026-08-14,,0.8,,Dividend - Re 0.80 Per Share,Final Dividend - Rs. - 0.8000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2021-09-22,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2022-04-28,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2022-09-22,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2023-04-21,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2023-09-18,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2024-04-12,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2024-09-19,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2025-05-02,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2025-09-23,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2026-04-24,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MOLDTKPAC,DIVIDEND,2026-09-11,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,MOLDTKPAC,BONUS,2026-10-09,,0.5,,Bonus 1:1,Bonus issue 1:1
+missing_in_dev,MOLOWVOL,SPLIT,2022-08-11,,0.2,,Inferred from price: 1:5 split,
+missing_in_dev,MOM30IETF,SPLIT,2022-08-12,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,MOMOMENTUM,SPLIT,2022-08-11,,0.2,,Inferred from price: 1:5 split,
+value_mismatch,MPHASIS,DIVIDEND,2021-09-13,2021-09-13,65.0,38,Annual General Meeting/Dividend - Rs 38 Per Share/Special Dividend - Rs 27 Per Share,Annual General Meeting/Dividend - Rs 38 Per Share/Special Dividend - Rs 27 Per Share
+value_mismatch,MUKANDLTD,DIVIDEND,2026-08-07,2026-08-07,3.0,2.0,Dividend - Rs 2 Per Share & Special Dividend Re 1 Per Share,Dividend - Rs 2 Per Share & Special Dividend Re 1 Per Share
+only_under_bse_in_dev,MUNJALAU,DIVIDEND,2022-09-08,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,MUNJALAU,DIVIDEND,2023-08-25,,2.0,,Annual General Meeting/Dividend - Rs  2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MUNJALAU,DIVIDEND,2024-09-19,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,MUNJALAU,DIVIDEND,2025-08-14,,1.0,,Dividend - Re 1 Per Sh,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,MUNJALAU,DIVIDEND,2026-08-20,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2021-08-24,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2021-11-23,,0.5,,Interim Dividend - Rs 0.50 Per Share,Interim Dividend - Rs. - 0.5000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2022-02-24,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2022-08-19,,3.5,,Interim Dividend - Rs  3.50 Per Share,Interim Dividend - Rs. - 3.5000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2022-11-21,,0.75,,Interim Dividend - Re 0.75 Per Share,Interim Dividend - Rs. - 0.7500
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2023-02-21,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2023-08-22,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2023-11-24,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2024-02-26,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2024-08-23,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2024-11-27,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2025-02-18,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2025-08-19,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2025-11-20,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2026-02-18,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2026-08-20,,1.5,,Interim Dividend - Rs 1.50 Per Share,Interim Dividend - Rs. - 1.5000
+only_under_bse_in_dev,NATCOPHARM,RIGHTS,2026-10-01,,,,Rights 2:21 @ Premium Rs 748/-,Right Issue of Equity Shares
+only_under_bse_in_dev,NATCOPHARM,DIVIDEND,2026-11-19,,1.25,,Interim Dividend - Rs 1.25 Per Share,Interim Dividend - Rs. - 1.2500
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2021-09-23,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2021-11-24,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2022-02-17,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2022-09-15,,1.5,,Annual General Meeting/Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2023-01-25,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2023-03-21,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2023-09-15,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2023-11-22,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2024-02-23,,2.0,,Interim Dividend - Rs  2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2024-09-20,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2024-11-29,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2025-02-14,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2025-09-19,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2025-11-14,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2026-02-06,,4.5,,Interim Dividend - Rs 4.50 Per Share,Interim Dividend - Rs. - 4.5000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2026-05-08,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2026-08-24,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,NATIONALUM,DIVIDEND,2026-11-06,,4.5,,Interim Dividend - Rs 4.50 Per Share,Interim Dividend - Rs. - 4.5000
+value_mismatch,NAVINFLUOR,DIVIDEND,2023-11-10,2023-11-10,8.0,5,Interim Dividend - Rs 5 Per Share/ Special Dividend - Rs 3 Per Share,Interim Dividend - Rs 5 Per Share/ Special Dividend - Rs 3 Per Share
+value_mismatch,NAVNETEDUL,DIVIDEND,2026-11-11,2026-11-11,3.0,1.5,Special Dividend - Rs 1.50 Per Share/ Interim Dividend - Rs 1.50 Per Share,Special Dividend - Rs 1.50 Per Share/ Interim Dividend - Rs 1.50 Per Share
+only_under_bse_in_dev,NBCC,DIVIDEND,2021-09-22,,0.47,,Dividend - Rs 0.47 Per Share,Final Dividend - Rs. - 0.4700
+only_under_bse_in_dev,NBCC,DIVIDEND,2022-09-01,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,NBCC,DIVIDEND,2023-09-01,,0.54,,Dividend - Re 0.54 Per Share,Final Dividend - Rs. - 0.5400
+only_under_bse_in_dev,NBCC,DIVIDEND,2024-09-06,,0.63,,Dividend - Re 0.63 Per Share,Final Dividend - Rs. - 0.6300
+only_under_bse_in_dev,NBCC,BONUS,2024-10-07,,0.6667,,Bonus 1:2,Bonus issue 1:2
+only_under_bse_in_dev,NBCC,DIVIDEND,2025-02-18,,0.53,,Interim Dividend - Re 0.53 Per Share,Interim Dividend - Rs. - 0.5300
+only_under_bse_in_dev,NBCC,DIVIDEND,2025-08-13,,0.21,,Interim Dividend - Re 0.21 Per Share,Interim Dividend - Rs. - 0.2100
+only_under_bse_in_dev,NBCC,DIVIDEND,2025-08-29,,0.14,,Dividend - Re 0.14 Per Share,Final Dividend - Rs. - 0.1400
+only_under_bse_in_dev,NBCC,DIVIDEND,2025-11-19,,0.21,,Interim Dividend - Re 0.21 Per Share,Interim Dividend - Rs. - 0.2100
+only_under_bse_in_dev,NBCC,DIVIDEND,2026-02-25,,0.12,,Interim Dividend - Re 0.12 Per Share,Interim Dividend - Rs. - 0.1200
+only_under_bse_in_dev,NBCC,DIVIDEND,2026-08-17,,0.15,,Interim Dividend - Re 0.15 Per Share,Interim Dividend - Rs. - 0.1500
+only_under_bse_in_dev,NBCC,DIVIDEND,2026-08-28,,0.46,,Dividend - Re 0.46 Per Share,Final Dividend - Rs. - 0.4600
+only_under_bse_in_dev,NBCC,DIVIDEND,2026-11-11,,0.25,,Interim Dividend - Re 0.25 Per Share,Interim Dividend - Rs. - 0.2500
+only_under_bse_in_dev,NELCAST,DIVIDEND,2022-07-26,,0.3,,Annual General Meeting/Dividend - Rs 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,NELCAST,DIVIDEND,2023-07-28,,0.4,,Annual General Meeting/Dividend - Re 0.40 Per Share,Dividend - Rs. - 0.4000
+only_under_bse_in_dev,NELCAST,DIVIDEND,2024-07-18,,0.4,,Annual General Meeting/Dividend - Rs 0.40 Per Share,Dividend - Rs. - 0.4000
+only_under_bse_in_dev,NELCAST,DIVIDEND,2025-07-25,,0.5,,Dividend - Re 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,NELCAST,DIVIDEND,2026-07-20,,0.7,,Dividend - Re 0.70 Per Share,Dividend - Rs. - 0.7000
+value_mismatch,NESTLEIND,DIVIDEND,2022-04-21,2022-04-21,90.0,25,Interim Dividend - Rs 25 Per Sh/Dividend - Rs 65 Per Share,Interim Dividend - Rs 25 Per Sh/Dividend - Rs 65 Per Share
+missing_in_dev,NIF100IETF,SPLIT,2024-05-10,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,NIFTYBETA,SPLIT,2023-09-25,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,NV20,SPLIT,2026-02-27,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,NV20IETF,SPLIT,2024-03-01,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,ONGC,DIVIDEND,2021-09-08,,1.85,,Dividend - Rs 1.85 Per Share,Final Dividend - Rs. - 1.8500
+only_under_bse_in_dev,ONGC,DIVIDEND,2021-11-22,,5.5,,Interim Dividend - Rs 5.50 Per Share,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,ONGC,DIVIDEND,2022-02-21,,1.75,,Interim Dividend - Rs 1.75 Per Share,Interim Dividend - Rs. - 1.7500
+only_under_bse_in_dev,ONGC,DIVIDEND,2022-08-18,,3.25,,Dividend - Rs 3.25 Per Share,Final Dividend - Rs. - 3.2500
+only_under_bse_in_dev,ONGC,DIVIDEND,2022-11-21,,6.75,,Interim Dividend - Rs 6.75 Per Share,Interim Dividend - Rs. - 6.7500
+only_under_bse_in_dev,ONGC,DIVIDEND,2023-02-24,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,ONGC,DIVIDEND,2023-08-18,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,ONGC,DIVIDEND,2023-11-21,,5.75,,Interim Dividend - Rs 5.75 Per Share,Interim Dividend - Rs. - 5.7500
+only_under_bse_in_dev,ONGC,DIVIDEND,2024-02-16,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,ONGC,DIVIDEND,2024-08-23,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,ONGC,DIVIDEND,2024-11-19,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,ONGC,DIVIDEND,2025-02-07,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,ONGC,DIVIDEND,2025-09-04,,1.25,,Dividend - Rs 1.25 Per Share,Final Dividend - Rs. - 1.2500
+only_under_bse_in_dev,ONGC,DIVIDEND,2025-11-14,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,ONGC,DIVIDEND,2026-02-18,,6.25,,Interim Dividend - Rs 6.25 Per Share,Interim Dividend - Rs. - 6.2500
+only_under_bse_in_dev,ONGC,DIVIDEND,2026-09-04,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,ONGC,DIVIDEND,2026-11-12,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,ONIDA,RIGHTS,2025-06-30,,,,Rights 3:14 @ Premium Rs 9/-,Right Issue of Equity Shares
+only_under_bse_in_dev,ORIENTHOT,DIVIDEND,2023-07-13,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,ORIENTHOT,DIVIDEND,2024-07-11,,0.5,,Dividend - Re 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,ORIENTHOT,DIVIDEND,2025-07-17,,0.5,,Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,ORIENTHOT,DIVIDEND,2026-07-23,,0.65,,Dividend - Rs 0.65 Per Share,Final Dividend - Rs. - 0.6500
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2021-08-27,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2021-11-25,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2022-08-26,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2022-11-23,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2023-08-22,,5.0,,Annual General Meeting/Dividend - Rs 5 Per Sh,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2023-11-17,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2024-08-22,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2024-11-22,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2025-09-02,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PANAMAPET,DIVIDEND,2026-08-17,,3.0,,Dividend - Rs 3 Per Share,Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PCBL,DIVIDEND,2022-02-01,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,PCBL,SPLIT,2022-04-11,,0.5,,Face Value Split (Sub-Division) - From Rs 2/- Per Share To Re 1/- Per Share,Stock  Split From Rs.2/- to Rs.1/-
+only_under_bse_in_dev,PCBL,DIVIDEND,2023-02-10,,5.5,,Interim Dividend - Rs 5.50 Per Share,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,PCBL,DIVIDEND,2024-01-29,,5.5,,Interim Dividend - Rs 5.50 Per Share,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,PCBL,DIVIDEND,2025-01-16,,5.5,,Interim Dividend - Rs 5.50 Per Share,Interim Dividend - Rs. - 5.5000
+only_under_bse_in_dev,PCBL,DIVIDEND,2025-10-27,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,PCBL,DIVIDEND,2026-08-04,,4.5,,Interim Dividend - Rs 4.50 Per Share,Interim Dividend - Rs. - 4.5000
+value_mismatch,PDMJEPAPER,DIVIDEND,2022-08-04,2022-08-04,0.5,0.3,Annual General Meeting/Dividend - Rs 0.30 Per Share/Special Dividend - Rs 0.20 Per Share,Annual General Meeting/Dividend - Rs 0.30 Per Share/Special Dividend - Rs 0.20 Per Share
+only_under_bse_in_dev,PDSL,DIVIDEND,2022-07-21,,23.85,,Annual General Meeting/Dividend - Rs 23.85 Per Share,Final Dividend - Rs. - 23.8500
+only_under_bse_in_dev,PDSL,SPLIT,2022-08-26,,0.2,,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,Stock  Split From Rs.10/- to Rs.2/-
+only_under_bse_in_dev,PDSL,DIVIDEND,2022-11-17,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,PDSL,DIVIDEND,2023-07-24,,2.6,,Annual General Meeting/Dividend - Rs 2.60 Per Share,Final Dividend - Rs. - 2.6000
+only_under_bse_in_dev,PDSL,DIVIDEND,2023-11-15,,1.6,,Interim Dividend - Rs 1.60 Per Share,Interim Dividend - Rs. - 1.6000
+only_under_bse_in_dev,PDSL,DIVIDEND,2024-07-19,,3.15,,Annual General Meeting/Dividend - Rs 3.15 Per Share,Final Dividend - Rs. - 3.1500
+only_under_bse_in_dev,PDSL,DIVIDEND,2024-11-12,,1.65,,Interim Dividend - Rs 1.65 Per Share,Interim Dividend - Rs. - 1.6500
+only_under_bse_in_dev,PDSL,DIVIDEND,2025-07-17,,1.7,,Dividend - Rs 1.70 Per Share,Final Dividend - Rs. - 1.7000
+only_under_bse_in_dev,PDSL,DIVIDEND,2025-10-31,,1.65,,Interim Dividend - Rs 1.65 Per Share,Interim Dividend - Rs. - 1.6500
+only_under_bse_in_dev,PDSL,DIVIDEND,2026-07-24,,1.65,,Dividend - Rs 1.65 Per Share,Final Dividend - Rs. - 1.6500
+only_under_bse_in_dev,PDSL,DIVIDEND,2026-11-11,,2.2,,Interim Dividend - Rs 2.20 Per Share,Interim Dividend - Rs. - 2.2000
+value_mismatch,PERSISTENT,DIVIDEND,2023-07-11,2023-07-11,22.0,12,Annual General Meeting/Dividend - Rs 12 Per Share/ Special Dividend - Rs 10 Per Share,Annual General Meeting/Dividend - Rs 12 Per Share/ Special Dividend - Rs 10 Per Share
+value_mismatch,PFIZER,DIVIDEND,2023-08-11,2023-08-11,40.0,35,Dividend - Rs 35 Per Share/ Special Dividend - Rs 5 Per Share,Dividend - Rs 35 Per Share/ Special Dividend - Rs 5 Per Share
+value_mismatch,PFIZER,DIVIDEND,2025-07-09,2025-07-09,165.0,35,Dividend - Rs 35 Per Share & Special Dividend Of Rs 100 Per Share/ Special Dividend Of Rs 30,Dividend - Rs 35 Per Share & Special Dividend Of Rs 100 Per Share/ Special Dividend Of Rs 30
+value_mismatch,PGHH,DIVIDEND,2024-02-09,2024-02-09,160.0,100,Interim Dividend - Rs 100 Per Share/ Special Dividend - Rs 60 Per Share,Interim Dividend - Rs 100 Per Share/ Special Dividend - Rs 60 Per Share
+value_mismatch,PGHH,DIVIDEND,2026-02-05,2026-02-05,195.0,170,Interim Dividend - Rs 170 Per Share/ Special Dividend - Rs 25 Per Share,Interim Dividend - Rs 170 Per Share/ Special Dividend - Rs 25 Per Share
+value_mismatch,PGHL,DIVIDEND,2021-11-02,2021-11-02,130.0,40,Annual General Meeting/Dividend - Rs 40 Per Share/Special Dividend - Rs 90 Per Share,Annual General Meeting/Dividend - Rs 40 Per Share/Special Dividend - Rs 90 Per Share
+value_mismatch,PGHL,DIVIDEND,2024-02-14,2024-02-14,200.0,50,Interim Dividend - Rs 50 Per Share & Special Dividend Rs 150 Per Share,Interim Dividend - Rs 50 Per Share & Special Dividend Rs 150 Per Share
+value_mismatch,PGHL,DIVIDEND,2026-02-12,2026-02-12,160.0,110,Interim Dividend - Rs 110 Per Share & Special Dividend Rs 50 Per Share,Interim Dividend - Rs 110 Per Share & Special Dividend Rs 50 Per Share
+only_under_bse_in_dev,PIIND,DIVIDEND,2021-09-06,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2022-02-14,,3.0,,Interim Dividend - Rs 3 Per Share,Interim Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2022-08-25,,3.0,,Annual General Meeting/Dividend - Rs  3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2023-02-24,,4.5,,Interim Dividend - Rs  4.5 Per Share,Interim Dividend - Rs. - 4.5000
+only_under_bse_in_dev,PIIND,DIVIDEND,2023-08-11,,5.5,,Annual General Meeting/Dividend - Rs  5.50 Per Share,Final Dividend - Rs. - 5.5000
+only_under_bse_in_dev,PIIND,DIVIDEND,2024-02-21,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2024-08-20,,9.0,,Dividend - Rs 9 Per Share,Final Dividend - Rs. - 9.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2025-02-14,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2025-08-07,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2026-02-23,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,PIIND,DIVIDEND,2026-08-07,,10.0,,Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+value_mismatch,PIONEEREMB,DIVIDEND,2022-07-04,2022-07-04,0.6,0.3,Dividend - Rs 0.30 Per Share ; Annual General Meeting/Dividend - Rs 0.3 Per Share,Dividend - Rs 0.30 Per Share
+only_under_bse_in_dev,PLASTIBLEN,DIVIDEND,2022-06-17,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Dividend - Rs. - 4.0000
+only_under_bse_in_dev,PLASTIBLEN,DIVIDEND,2024-07-23,,4.25,,Dividend - Rs 4.25 Per Share,Final Dividend - Rs. - 4.2500
+only_under_bse_in_dev,PLASTIBLEN,DIVIDEND,2025-07-08,,2.5,,Dividend - Rs 2.50 Per Share,Dividend - Rs. - 2.5000
+only_under_bse_in_dev,PLASTIBLEN,DIVIDEND,2026-08-17,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PNB,DIVIDEND,2022-06-22,,0.64,,Annual General Meeting/Dividend - Rs 0.64 Per Share,Dividend - Rs. - 0.6400
+only_under_bse_in_dev,PNB,DIVIDEND,2023-06-23,,0.65,,Annual General Meeting/Dividend - Rs  0.65 Per Share,Dividend - Rs. - 0.6500
+only_under_bse_in_dev,PNB,DIVIDEND,2024-06-21,,1.5,,Dividend - Rs 1.50 Per Share,Dividend - Rs. - 1.5000
+only_under_bse_in_dev,PNB,DIVIDEND,2025-06-20,,2.9,,Dividend - Rs 2.90 Per Share,Final Dividend - Rs. - 2.9000
+only_under_bse_in_dev,PNB,DIVIDEND,2026-06-12,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,PNCINFRA,DIVIDEND,2021-09-21,,0.5,,Annual General Meeting/Dividend - Rs 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PNCINFRA,DIVIDEND,2022-09-21,,0.5,,Annual General Meeting/Dividend - Rs  0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PNCINFRA,DIVIDEND,2023-09-22,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PNCINFRA,DIVIDEND,2024-09-20,,0.6,,Annual General Meeting/Dividend - Re 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,PNCINFRA,DIVIDEND,2025-09-22,,0.6,,Dividend - Re 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,PNCINFRA,DIVIDEND,2026-09-23,,0.6,,Dividend - Re 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,POLYMED,DIVIDEND,2021-09-16,,2.5,,Dividend - Rs 2.50 Per Share,Dividend - Rs. - 2.5000
+only_under_bse_in_dev,POLYMED,DIVIDEND,2022-09-16,,2.5,,Annual General Meeting/Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,POLYMED,DIVIDEND,2023-09-21,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,POLYMED,DIVIDEND,2024-09-19,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,POLYMED,DIVIDEND,2025-09-18,,3.5,,Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+only_under_bse_in_dev,POLYMED,DIVIDEND,2026-08-28,,3.5,,Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+value_mismatch,POLYPLEX,DIVIDEND,2022-11-24,2022-11-24,55.0,20,Interim Dividend - Rs 20 Per Share & Special Dividend - Rs 35 Per Share,Interim Dividend - Rs 20 Per Share & Special Dividend - Rs 35 Per Share
+value_mismatch,POWERGRID,DIVIDEND,2021-12-22,2021-12-22,7.0,4,Interim Dividend - Rs 4 Per Share/ Special Dividend - Rs 3 Per Share,Interim Dividend - Rs 4 Per Share/ Special Dividend - Rs 3 Per Share
+value_mismatch,PRAJIND,DIVIDEND,2022-07-27,2022-07-27,4.2,2.7,Annual General Meeting/Dividend - Rs  2.70 Per Share/ Special Dividend- Rs 1.50 Per Share,Annual General Meeting/Dividend - Rs  2.70 Per Share/ Special Dividend- Rs 1.50 Per Share
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2021-08-24,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2021-11-11,,1.75,,Interim Dividend - Rs 1.75 Per Share,Interim Dividend - Rs. - 1.7500
+only_under_bse_in_dev,PRECWIRE,SPLIT,2021-12-22,,0.2,,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,Stock  Split From Rs.5/- to Rs.1/-
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2022-02-14,,0.45,,Interim Dividend - Rs 0.45 Per Share,Interim Dividend - Rs. - 0.4500
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2022-08-25,,0.8,,Annual General Meeting/Dividend - Rs  0.50 Per Share ; Interim Dividend - Rs  0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,PRECWIRE,BONUS,2022-12-22,,0.6667,,Bonus 1:2,Bonus issue 1:2
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2023-02-24,,0.3,,Interim Dividend - Re 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2023-08-28,,0.36,,Annual General Meeting/Dividend - Rs  0.36 Per Share,Final Dividend - Rs. - 0.3600
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2023-11-17,,0.3,,Interim Dividend - Re 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2024-02-20,,0.3,,Interim Dividend - Rs 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2024-09-13,,0.45,,Annual General Meeting/Dividend - Re 0.45 Per Share,Final Dividend - Rs. - 0.4500
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2024-11-19,,0.35,,Interim Dividend - Re 0.35 Per Share,Interim Dividend - Rs. - 0.3500
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2025-02-18,,0.3,,Interim Dividend - Re 0.30 Per Share,Interim Dividend - Rs. - 0.3000
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2025-07-25,,0.5,,Dividend - Rs 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2025-11-18,,0.35,,Interim Dividend - Rs 0.35 Per Share,Interim Dividend - Rs. - 0.3500
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2026-02-18,,0.35,,Interim Dividend - Re 0.35 Per Share,Interim Dividend - Rs. - 0.3500
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2026-07-31,,0.55,,Dividend - Re 0.55 Per Share,Final Dividend - Rs. - 0.5500
+only_under_bse_in_dev,PRECWIRE,DIVIDEND,2026-11-13,,0.35,,Interim Dividend - Re 0.35 Per Share,Interim Dividend - Rs. - 0.3500
+only_under_bse_in_dev,PREMIERPOL,DIVIDEND,2021-09-08,,0.5,,Annual General Meeting/Dividend - Rs 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PREMIERPOL,DIVIDEND,2022-09-16,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PREMIERPOL,DIVIDEND,2023-09-11,,0.5,,Annual General Meeting/Dividend - Re 0.50 Per Share,Final Dividend - Rs. - 0.5000
+only_under_bse_in_dev,PREMIERPOL,DIVIDEND,2024-09-09,,0.75,,Annual General Meeting/Dividend - Re  0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,PREMIERPOL,SPLIT,2024-11-05,,0.2,,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,Stock  Split From Rs.5/- to Rs.1/-
+only_under_bse_in_dev,PREMIERPOL,DIVIDEND,2025-09-17,,0.15,,Dividend - Re 0.15 Per Share,Final Dividend - Rs. - 0.1500
+only_under_bse_in_dev,PREMIERPOL,DIVIDEND,2026-09-17,,0.15,,Dividend - Re 0.15 Per Share,Final Dividend - Rs. - 0.1500
+missing_in_dev,PSUBANK,SPLIT,2026-07-10,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,PVTBANIETF,SPLIT,2024-03-01,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,QGOLDHALF,SPLIT,2021-12-16,,0.02,,Inferred from price: 1:50 split,
+missing_in_dev,QNIFTY,SPLIT,2026-02-13,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,QUAL30IETF,SPLIT,2024-05-10,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,RALLIS,DIVIDEND,2022-06-06,,3.0,,Annual General Meeting/Dividend - Rs  3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,RALLIS,DIVIDEND,2023-05-30,,2.5,,Annual General Meeting/Dividend - Rs  2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,RALLIS,DIVIDEND,2024-06-03,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,RALLIS,DIVIDEND,2025-06-05,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,RALLIS,DIVIDEND,2026-06-04,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,RAMASTEEL,DIVIDEND,2022-02-24,,0.5,,Interim Dividend - Rs 0.50 Per Share,Interim Dividend - Rs. - 0.5000
+only_under_bse_in_dev,RAMASTEEL,SPLIT,2022-08-25,,0.2,,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Re 1/- Per Share,Stock  Split From Rs.5/- to Rs.1/-
+only_under_bse_in_dev,RAMASTEEL,BONUS,2023-01-06,,0.2,,Bonus 4:1,Bonus issue 4:1
+only_under_bse_in_dev,RAMASTEEL,BONUS,2024-03-19,,0.3333,,Bonus 2:1,Bonus issue 2:1
+only_under_bse_in_dev,REDINGTON,BONUS,2021-08-18,,0.5,,Bonus 1:1,Bonus issue 1:1
+only_under_bse_in_dev,REDINGTON,DIVIDEND,2022-07-14,,6.6,,Dividend - Rs 6.60 Per Share,Final Dividend - Rs. - 6.6000
+only_under_bse_in_dev,REDINGTON,DIVIDEND,2023-07-07,,7.2,,Dividend - Rs 7.20 Per Share,Final Dividend - Rs. - 7.2000
+only_under_bse_in_dev,REDINGTON,DIVIDEND,2024-07-05,,6.2,,Dividend - Rs 6.20 Per Share,Dividend - Rs. - 6.2000
+only_under_bse_in_dev,REDINGTON,DIVIDEND,2025-07-04,,6.8,,Dividend - Rs 6.80 Per Share,Final Dividend - Rs. - 6.8000
+only_under_bse_in_dev,REDINGTON,DIVIDEND,2026-07-03,,6.0,,Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,RELAXO,DIVIDEND,2021-08-17,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,RELAXO,DIVIDEND,2022-08-17,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,RELAXO,DIVIDEND,2023-08-17,,2.5,,Annual General Meeting/Dividend - Rs  2.50 Per Share,Final Dividend - Rs. - 2.5000
+only_under_bse_in_dev,RELAXO,DIVIDEND,2024-08-22,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,RELAXO,DIVIDEND,2025-08-21,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,RELAXO,DIVIDEND,2026-09-18,,3.5,,Dividend - Rs 3.50 Per Share,Final Dividend - Rs. - 3.5000
+value_mismatch,RPGLIFE,DIVIDEND,2025-06-27,2025-06-27,24.0,20,Dividend - Rs 20 Per Share/ Special Dividend - Rs 4 Per Share,Dividend - Rs 20 Per Share/ Special Dividend - Rs 4 Per Share
+only_under_bse_in_dev,RSSOFTWARE,DIVIDEND,2024-07-19,,0.25,,Interim Dividend - Re 0.25 Per Share,Interim Dividend - Rs. - 0.2500
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2021-11-11,,3.2,,Interim Dividend - Rs 3.20 Per Share,Interim Dividend - Rs. - 3.2000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2022-06-14,,6.5,,Annual General Meeting/Interim Dividend - Rs 6.50 Per Sh,Interim Dividend - Rs. - 6.5000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2023-12-22,,6.8,,Interim Dividend - Rs 6.80 Per Share,Interim Dividend - Rs. - 6.8000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2024-03-28,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2024-11-19,,6.5,,Interim Dividend - Rs 6.50 Per Share,Interim Dividend - Rs. - 6.5000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2025-05-14,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2026-03-12,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,RSYSTEMS,DIVIDEND,2026-10-01,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,RUBYMILLS,DIVIDEND,2021-09-17,,0.75,,Dividend - Rs 0.75 Per Share,Final Dividend - Rs. - 0.7500
+only_under_bse_in_dev,RUBYMILLS,DIVIDEND,2022-08-24,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,RUBYMILLS,BONUS,2022-09-23,,0.5,,Bonus 1:1,Bonus issue 1:1
+only_under_bse_in_dev,RUBYMILLS,DIVIDEND,2023-09-20,,1.25,,Annual General Meeting/Dividend - Rs 1.25 Per Share,Final Dividend - Rs. - 1.2500
+only_under_bse_in_dev,RUBYMILLS,DIVIDEND,2024-09-13,,1.75,,Annual General Meeting/Dividend - Rs 1.75 Per Share,Final Dividend - Rs. - 1.7500
+only_under_bse_in_dev,RUBYMILLS,DIVIDEND,2025-09-04,,1.75,,Dividend - Rs 1.75 Per Share,Final Dividend - Rs. - 1.7500
+only_under_bse_in_dev,RUBYMILLS,DIVIDEND,2026-09-17,,2.5,,Dividend - Rs 2.5 Per Share,Final Dividend - Rs. - 2.5000
+value_mismatch,RUPA,DIVIDEND,2021-08-23,2021-08-23,5.0,3,Annual General Meeting/Dividend - Rs 3 Per Share/ Special Dividend - Rs 2 Per Share,Annual General Meeting/Dividend - Rs 3 Per Share/ Special Dividend - Rs 2 Per Share
+value_mismatch,SANOFI,DIVIDEND,2022-04-12,2022-04-12,490.0,181,Annual General Meeting/Dividend - Rs 181  Per Share/Special Dividend - Rs 309 Per Share,Annual General Meeting/Dividend - Rs 181  Per Share/Special Dividend - Rs 309 Per Share
+value_mismatch,SANOFI,DIVIDEND,2023-04-28,2023-04-28,377.0,194,Final Dividend - Rs  194/ Special Dividend - Rs 183 Per Share,Final Dividend - Rs  194/ Special Dividend - Rs 183 Per Share
+value_mismatch,SARDAEN,DIVIDEND,2023-09-08,2023-09-08,1.5,0.75,Dividend - Re 0.75 Per Share/Special Dividend - Re 0.75 Per Share,Dividend - Re 0.75 Per Share/Special Dividend - Re 0.75 Per Share
+only_under_bse_in_dev,SARLAPOLY,DIVIDEND,2022-09-20,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SARLAPOLY,DIVIDEND,2025-06-18,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,SARLAPOLY,DIVIDEND,2026-07-22,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SBIN,DIVIDEND,2022-05-25,,7.1,,Dividend - Rs 7.10 Per Share,Dividend - Rs. - 7.1000
+only_under_bse_in_dev,SBIN,DIVIDEND,2023-05-31,,11.3,,Dividend - Rs 11.30 Per Share,Dividend - Rs. - 11.3000
+only_under_bse_in_dev,SBIN,DIVIDEND,2024-05-22,,13.7,,Dividend - Rs 13.70 Per Share,Final Dividend - Rs. - 13.7000
+only_under_bse_in_dev,SBIN,DIVIDEND,2025-05-16,,15.9,,Dividend - Rs 15.90 Per Share,Final Dividend - Rs. - 15.9000
+only_under_bse_in_dev,SBIN,DIVIDEND,2026-05-15,,17.35,,Dividend - Rs 17.35 Per Share,Final Dividend - Rs. - 17.3500
+value_mismatch,SHAREINDIA,DIVIDEND,2022-07-26,2022-07-26,4.0,2,Dividend - Rs  2 Per Share ; Interim Dividend- Rs 2 Per Share,Interim Dividend- Rs 2 Per Share
+only_under_bse_in_dev,SHILPAMED,DIVIDEND,2021-09-20,,1.1,,Dividend - Rs 1.10 Per Share,Dividend - Rs. - 1.1000
+only_under_bse_in_dev,SHILPAMED,DIVIDEND,2022-09-19,,1.1,,Annual General Meeting/Dividend - Rs 1.10 Per Share,Dividend - Rs. - 1.1000
+only_under_bse_in_dev,SHILPAMED,DIVIDEND,2025-09-17,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SHILPAMED,BONUS,2025-10-03,,0.5,,Bonus 1:1,Bonus issue 1:1
+only_under_bse_in_dev,SHILPAMED,DIVIDEND,2026-09-04,,0.6,,Dividend - Re 0.60 Per Share,Final Dividend - Rs. - 0.6000
+only_under_bse_in_dev,SHIVAMAUTO,RIGHTS,2021-12-09,,,,Rights 2:9 @ Premium Rs 16/-,Right Issue of Equity Shares
+only_under_bse_in_dev,SHIVAMAUTO,RIGHTS,2026-10-15,,,,Rights 19:25 @ Premium Rs 10/-,Right Issue of Equity Shares
+value_mismatch,SHREYANIND,DIVIDEND,2024-07-29,2024-07-29,5.0,3,Dividend - Rs 3 Per Share/Special Dividend - Rs 2 Per Share,Dividend - Rs 3 Per Share/Special Dividend - Rs 2 Per Share
+value_mismatch,SHREYANIND,DIVIDEND,2025-08-05,2025-08-05,5.0,3,Dividend - Rs 3 Per Share/Special Dividend - Rs 2 Per Share,Dividend - Rs 3 Per Share/Special Dividend - Rs 2 Per Share
+missing_in_dev,SILVER1,SPLIT,2026-02-27,,0.1,,Inferred from price: 1:10 split,
+missing_in_dev,SILVERADD,SPLIT,2026-08-28,,0.1,,Inferred from price: 1:10 split,
+only_under_bse_in_dev,SMSPHARMA,DIVIDEND,2021-09-22,,0.3,,Annual General Meeting/ Dividend Rs 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,SMSPHARMA,DIVIDEND,2022-09-22,,0.3,,Dividend - Re 0.30  Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,SMSPHARMA,DIVIDEND,2023-09-22,,0.3,,Dividend - Re 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,SMSPHARMA,DIVIDEND,2024-09-23,,0.4,,Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,SMSPHARMA,DIVIDEND,2025-09-22,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,SMSPHARMA,DIVIDEND,2026-09-22,,0.4,,Dividend - Re 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,SOLARINDS,DIVIDEND,2021-08-18,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,SOLARINDS,DIVIDEND,2022-05-27,,7.5,,Annual General Meeting/ Dividend - Rs 7.50 Per Share,Final Dividend - Rs. - 7.5000
+only_under_bse_in_dev,SOLARINDS,DIVIDEND,2023-06-09,,8.0,,Annual General Meeting/Dividend - Rs 8 Per Share,Final Dividend - Rs. - 8.0000
+only_under_bse_in_dev,SOLARINDS,DIVIDEND,2024-07-04,,8.5,,Annual General Meeting/Dividend - Rs 8.50 Per Share,Final Dividend - Rs. - 8.5000
+only_under_bse_in_dev,SOLARINDS,DIVIDEND,2025-07-08,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Final Dividend - Rs. - 10.0000
+only_under_bse_in_dev,SOLARINDS,DIVIDEND,2026-07-28,,11.0,,Dividend - Rs 11 Per Share,Final Dividend - Rs. - 11.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2022-09-15,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2023-08-18,,3.0,,Annual General Meeting/Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2024-08-05,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2025-09-11,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2026-05-08,,4.0,,Interim Dividend - Rs 4 Per Share,Interim Dividend - Rs. - 4.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2026-08-05,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SOMANYCERA,DIVIDEND,2026-11-13,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,SOUTHBANK,DIVIDEND,2023-08-17,,0.3,,Annual General Meeting/Dividend - Re 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,SOUTHBANK,RIGHTS,2024-02-27,,,,Rights 1:4 @ Premium Rs 21/-,Right Issue of Equity Shares
+only_under_bse_in_dev,SOUTHBANK,DIVIDEND,2024-08-20,,0.3,,Annual General Meeting/Dividend - Rs 0.30 Per Share,Final Dividend - Rs. - 0.3000
+only_under_bse_in_dev,SOUTHBANK,DIVIDEND,2025-08-13,,0.4,,Dividend - Rs 0.40 Per Share,Final Dividend - Rs. - 0.4000
+only_under_bse_in_dev,SOUTHBANK,DIVIDEND,2026-08-13,,0.45,,Dividend - Re 0.45 Per Share,Final Dividend - Rs. - 0.4500
+value_mismatch,STARPAPER,DIVIDEND,2023-09-15,2023-09-15,5.0,3.5,Dividend - Rs 3.50 Per Share/Special Dividend - Rs 1.50 Per Share,Dividend - Rs 3.50 Per Share/Special Dividend - Rs 1.50 Per Share
+only_under_bse_in_dev,SUDARSCHEM,DIVIDEND,2022-08-01,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,SUDARSCHEM,DIVIDEND,2023-08-04,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,SUDARSCHEM,DIVIDEND,2024-03-19,,3.6,,Interim Dividend - Rs 3.60 Per Share,Interim Dividend - Rs. - 3.6000
+only_under_bse_in_dev,SUDARSCHEM,DIVIDEND,2024-07-26,,1.0,,Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SUDARSCHEM,DIVIDEND,2025-09-22,,4.5,,Dividend - Rs 4.50 Per Share,Final Dividend - Rs. - 4.5000
+only_under_bse_in_dev,SUDARSCHEM,DIVIDEND,2026-08-11,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+value_mismatch,SUNDRMFAST,DIVIDEND,2022-11-17,2022-11-17,5.57,3.57,Interim Dividend - Rs 3.57 Per Share & Special Dividend - Rs 2 Per Share,Interim Dividend - Rs 3.57 Per Share & Special Dividend - Rs 2 Per Share
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2021-08-23,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2022-02-09,,7.0,,Interim Dividend - Rs 7 Per Share,Interim Dividend - Rs. - 7.0000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2022-08-19,,3.0,,Dividend - Rs 3 Per Share,Final Dividend - Rs. - 3.0000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2023-02-08,,7.5,,Interim Dividend - Rs 7.50 Per Share,Interim Dividend - Rs. - 7.5000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2023-07-28,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2024-02-09,,8.5,,Interim Dividend - Rs 8.50 Per Share,Interim Dividend - Rs. - 8.5000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2024-07-12,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2025-02-06,,10.5,,Interim Dividend - Rs 10.50 Per Share,Interim Dividend - Rs. - 10.5000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2025-07-07,,5.5,,Dividend - Rs 5.50 Per Share,Final Dividend - Rs. - 5.5000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2026-02-05,,11.0,,Interim Dividend - Rs 11 Per Share,Interim Dividend - Rs. - 11.0000
+only_under_bse_in_dev,SUNPHARMA,DIVIDEND,2026-07-07,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2021-10-29,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2022-06-21,,18.0,,Annual General Meeting/Dividend - Rs 18 Per Share,Final Dividend - Rs. - 18.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2022-11-07,,6.0,,Interim Dividend - Rs 6 Per Share,Interim Dividend - Rs. - 6.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2023-06-21,,20.0,,Annual General Meeting/Dividend - Rs 20 Per Share,Final Dividend - Rs. - 20.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2023-11-07,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2024-06-21,,22.0,,Annual General Meeting/Dividend - Rs 22 Per Share,Final Dividend - Rs. - 22.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2024-10-30,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2025-06-20,,24.0,,Dividend - Rs 24 Per Share,Final Dividend - Rs. - 24.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2025-11-03,,11.0,,Interim Dividend - Rs 11 Per Share,Interim Dividend - Rs. - 11.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2026-06-25,,25.0,,Dividend - Rs 25 Per Share,Final Dividend - Rs. - 25.0000
+only_under_bse_in_dev,SUPREMEIND,DIVIDEND,2026-10-30,,12.0,,Interim Dividend - Rs 12 Per Share,Interim Dividend - Rs. - 12.0000
+value_mismatch,SWELECTES,DIVIDEND,2024-07-22,2024-07-22,4.0,3,Annual General Meeting/Dividend - Rs 3 Per Share/Special Dividend - Re 1 Per Share,Annual General Meeting/Dividend - Rs 3 Per Share/Special Dividend - Re 1 Per Share
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2021-11-02,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2022-02-03,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2022-08-04,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2022-08-25,,6.0,,Annual General Meeting/Dividend - Rs 6 Per Share,Final Dividend - Rs. - 6.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2022-10-31,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2023-07-21,,1.0,,Annual General Meeting/Dividend - Re 1 Per Share,Final Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2023-08-04,,1.0,,Interim Dividend - Rs 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2023-11-03,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2024-02-07,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2024-07-26,,8.0,,Annual General Meeting/Dividend - Rs 8 Per Sh,Final Dividend - Rs. - 8.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2024-08-21,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2024-11-07,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2025-02-11,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2025-07-18,,8.0,,Annual General Meeting/Dividend - Rs 8 Per Share,Final Dividend - Rs. - 8.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2025-08-07,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2025-11-12,,1.0,,Interim Dividend - Re 1 Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2026-02-03,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2026-07-17,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2026-08-11,,1.0,,Interim Dividend - Re 1  Per Share,Interim Dividend - Rs. - 1.0000
+only_under_bse_in_dev,SYMPHONY,DIVIDEND,2026-11-04,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+value_mismatch,SYNGENE,DIVIDEND,2022-06-30,2022-06-30,1.0,0.5,Dividend - Rs 0.50 Per Share/Special Dividend - Rs 0.50 Per Share,Dividend - Rs 0.50 Per Share/Special Dividend - Rs 0.50 Per Share
+value_mismatch,SYNGENE,DIVIDEND,2023-06-30,2023-06-30,1.25,0.5,Dividend - Rs 0.50 Per Share/Special Dividend - Rs 0.75 Per Share,Dividend - Rs 0.50 Per Share/Special Dividend - Rs 0.75 Per Share
+only_under_bse_in_dev,TATACAP,DIVIDEND,2026-07-27,,0.57,,Dividend - Re 0.57 Per Share,Final Dividend - Rs. - 0.5700
+only_under_bse_in_dev,TATAPOWER,DIVIDEND,2022-06-15,,1.75,,Dividend - Rs 1.75 Per Share,Final Dividend - Rs. - 1.7500
+only_under_bse_in_dev,TATAPOWER,DIVIDEND,2023-06-07,,2.0,,Annual General Meeting/Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,TATAPOWER,DIVIDEND,2024-07-04,,2.0,,Dividend - Rs 2 Per Share,Final Dividend - Rs. - 2.0000
+only_under_bse_in_dev,TATAPOWER,DIVIDEND,2025-06-20,,2.25,,Dividend - Rs 2.25 Per Share,Final Dividend - Rs. - 2.2500
+only_under_bse_in_dev,TATAPOWER,DIVIDEND,2026-06-23,,2.5,,Dividend - Rs 2.50 Per Share,Final Dividend - Rs. - 2.5000
+value_mismatch,TATATECH,DIVIDEND,2024-06-13,2024-06-13,10.05,8.4,Dividend - Rs 8.40 Per Share & Special Dividend Rs 1.65 Per Share,Dividend - Rs 8.40 Per Share & Special Dividend Rs 1.65 Per Share
+value_mismatch,TATATECH,DIVIDEND,2025-06-16,2025-06-16,11.7,8.35,Dividend - Rs 8.35 Per Share & Special Dividend - Rs 3.35 Per Share,Dividend - Rs 8.35 Per Share & Special Dividend - Rs 3.35 Per Share
+value_mismatch,TATATECH,DIVIDEND,2026-06-18,2026-06-18,11.7,8.35,Dividend - Rs 8.35 Per Share & Special Dividend - Rs 3.35 Per Share,Dividend - Rs 8.35 Per Share & Special Dividend - Rs 3.35 Per Share
+value_mismatch,TCS,DIVIDEND,2023-01-16,2023-01-16,75.0,8,Interim Dividend - Rs 8 Per Share Special Dividend - Rs 67 Per Share,Interim Dividend - Rs 8 Per Share Special Dividend - Rs 67 Per Share
+value_mismatch,TCS,DIVIDEND,2024-01-19,2024-01-19,27.0,9,Interim Dividend - Rs 9 Per Share Special Dividend - Rs 18 Per Share,Interim Dividend - Rs 9 Per Share Special Dividend - Rs 18 Per Share
+value_mismatch,TCS,DIVIDEND,2025-01-17,2025-01-17,76.0,10,Interim Dividend - Rs 10 Per Share Special Dividend - Rs 66 Per Share,Interim Dividend - Rs 10 Per Share Special Dividend - Rs 66 Per Share
+value_mismatch,TCS,DIVIDEND,2026-01-16,2026-01-16,57.0,11,Interim Dividend Rs 11 Per Share/ Special Dividend Rs 46 Per Share,Interim Dividend Rs 11 Per Share/ Special Dividend Rs 46 Per Share
+only_under_bse_in_dev,TECHM,DIVIDEND,2021-11-02,,15.0,,Special Dividend - Rs 15 Per Share,Special Dividend - Rs. - 15.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2022-07-21,,30.0,,Annual General Meeting/Special Dividend - Rs 15 Per Share/Dividend - Rs 15 Per Share,Special Dividend - Rs. - 15.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2022-11-09,,18.0,,Special Dividend - Rs 18 Per Share,Special Dividend - Rs. - 18.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2023-07-21,,32.0,,Annual General Meeting/Dividend - Rs  32 Per Share,Final Dividend - Rs. - 32.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2023-11-02,,12.0,,Interim Dividend - Rs 12 Per Share,Interim Dividend - Rs. - 12.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2024-07-19,,28.0,,Annual General Meeting/Dividend - Rs 28 Per Share,Final Dividend - Rs. - 28.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2024-10-31,,15.0,,Interim Dividend - Rs 15 Per Share,Interim Dividend - Rs. - 15.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2025-07-04,,30.0,,Dividend - Rs 30 Per Share,Final Dividend - Rs. - 30.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2025-10-20,,15.0,,Interim Dividend - Rs 15 Per Share,Interim Dividend - Rs. - 15.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2026-07-03,,36.0,,Dividend - Rs 36 Per Share,Final Dividend - Rs. - 36.0000
+only_under_bse_in_dev,TECHM,DIVIDEND,2026-10-23,,15.0,,Interim Dividend - Rs  15 Per Share,Interim Dividend - Rs. - 15.0000
+only_under_bse_in_dev,TECHM,BONUS,2026-11-30,,0.5,,Bonus 1:1,Bonus issue 1:1
+value_mismatch,THERMAX,DIVIDEND,2026-07-03,2026-07-03,20.0,14.0,Dividend - Rs 14 Per Share/Special Dividend - Rs 6 Per Share,Dividend - Rs 14 Per Share/Special Dividend - Rs 6 Per Share
+value_mismatch,THOMASCOOK,DIVIDEND,2024-08-16,2024-08-16,0.6,0.4,Dividend - Rs 0.40 Per Share/Special Dividend - Rs. 0.20 Per Share,Dividend - Rs 0.40 Per Share/Special Dividend - Rs. 0.20 Per Share
+only_under_bse_in_dev,TITAN,DIVIDEND,2022-07-08,,7.5,,Annual General Meeting/Dividend - Rs 7.50 Per Share,Dividend - Rs. - 7.5000
+only_under_bse_in_dev,TITAN,DIVIDEND,2023-07-13,,10.0,,Annual General Meeting/Dividend - Rs 10 Per Share,Dividend - Rs. - 10.0000
+only_under_bse_in_dev,TITAN,DIVIDEND,2024-06-27,,11.0,,Annual General Meeting/Dividend - Rs 11 Per Share,Dividend - Rs. - 11.0000
+only_under_bse_in_dev,TITAN,DIVIDEND,2025-07-08,,11.0,,Dividend - Rs 11 Per Share,Dividend - Rs. - 11.0000
+only_under_bse_in_dev,TITAN,DIVIDEND,2026-07-09,,15.0,,Dividend - Rs 15 Per Share,Dividend - Rs. - 15.0000
+value_mismatch,TMPV,DIVIDEND,2024-06-11,2024-06-11,6.0,3,Dividend - Rs 3 Per Share & Special Dividend - Rs 3 Per Share,Dividend - Rs 3 Per Share & Special Dividend - Rs 3 Per Share
+value_mismatch,TORNTPOWER,DIVIDEND,2023-02-22,2023-02-22,22.0,9,Interim Dividend - Rs 09 Per Share / Special Dividend - Rs 13 Per Share,Interim Dividend - Rs 09 Per Share / Special Dividend - Rs 13 Per Share
+only_under_bse_in_dev,TRENT,DIVIDEND,2022-02-22,,0.6,,Interim Dividend - Rs 0.60 Per Share,Interim Dividend - Rs. - 0.6000
+only_under_bse_in_dev,TRENT,DIVIDEND,2022-05-20,,1.1,,Dividend- Rs 1.1 Per Share,Final Dividend - Rs. - 1.1000
+only_under_bse_in_dev,TRENT,DIVIDEND,2023-05-25,,2.2,,Dividend - Rs 2.20 Per Share,Dividend - Rs. - 2.2000
+only_under_bse_in_dev,TRENT,DIVIDEND,2024-05-22,,3.2,,Dividend - Rs 3.20 Per Share,Dividend - Rs. - 3.2000
+only_under_bse_in_dev,TRENT,DIVIDEND,2025-06-12,,5.0,,Dividend - Rs 5 Per Share,Final Dividend - Rs. - 5.0000
+only_under_bse_in_dev,TRENT,BONUS,2026-06-04,,0.6667,,Bonus 1:2,Bonus issue 1:2
+only_under_bse_in_dev,TRENT,DIVIDEND,2026-06-12,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+value_mismatch,TRITURBINE,DIVIDEND,2021-11-08,2021-11-08,1.0,0.4,Interim Dividend - Rs 0.40 Per Share/ Special Dividend - Rs 0.60 Per Share,Interim Dividend - Rs 0.40 Per Share/ Special Dividend - Rs 0.60 Per Share
+value_mismatch,TRITURBINE,DIVIDEND,2022-08-11,2022-08-11,1.55,0.85,Dividend - Re 0.85 Per Share/ Special Dividend - Re 0.70 Per Share,Dividend - Re 0.85 Per Share/ Special Dividend - Re 0.70 Per Share
+value_mismatch,TRITURBINE,DIVIDEND,2024-02-16,2024-02-16,2.3,1.3,Interim Dividend - Rs 1.30 Per Share/ Special Dividend - Re 1 Per Share,Interim Dividend - Rs 1.30 Per Share/ Special Dividend - Re 1 Per Share
+value_mismatch,TRIVENI,DIVIDEND,2024-02-09,2024-02-09,4.5,2.25,Interim Dividend - Rs 2.25 Per Share & Special Dividend Rs 2.25 Per Share,Interim Dividend - Rs 2.25 Per Share & Special Dividend Rs 2.25 Per Share
+value_mismatch,TSFINV,DIVIDEND,2022-06-29,2022-06-29,1.75,1,Annual General Meeting/Dividend - Rs 1 Per Share/Special Dividend - Rs 0.75 Per Share,Annual General Meeting/Dividend - Rs 1 Per Share/Special Dividend - Rs 0.75 Per Share
+value_mismatch,TSFINV,DIVIDEND,2023-07-03,2023-07-03,2.5,1.5,Annual General Meeting/Dividend - Rs 1.50 Per Share/ Special Dividend - Re 1 Per Share,Annual General Meeting/Dividend - Rs 1.50 Per Share/ Special Dividend - Re 1 Per Share
+only_under_bse_in_dev,TVSMOTOR,DIVIDEND,2022-03-25,,3.75,,Interim Dividend - Rs 3.75 Per Share,Interim Dividend - Rs. - 3.7500
+only_under_bse_in_dev,TVSMOTOR,DIVIDEND,2023-02-02,,5.0,,Interim Dividend - Rs 5 Per Share,Interim Dividend - Rs. - 5.0000
+only_under_bse_in_dev,TVSMOTOR,DIVIDEND,2024-03-19,,8.0,,Interim Dividend - Rs 8 Per Share,Interim Dividend - Rs. - 8.0000
+only_under_bse_in_dev,TVSMOTOR,DIVIDEND,2025-03-26,,10.0,,Interim Dividend - Rs 10 Per Share,Interim Dividend - Rs. - 10.0000
+missing_in_dev,TVSMOTOR,BONUS,2025-08-25,,0.2,,Scheme Of Arrangement - Bonus Ncrps 4:1,
+only_under_bse_in_dev,TVSMOTOR,DIVIDEND,2026-03-30,,12.0,,Interim Dividend - Rs 12 Per Share,Interim Dividend - Rs. - 12.0000
+only_under_bse_in_dev,UNICHEMLAB,DIVIDEND,2022-08-01,,4.0,,Annual General Meeting/Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+value_mismatch,UNIDT,DIVIDEND,2023-08-25,2023-08-25,1.2,0.6,Interim Dividend - Re 0.60 Per Share ; Dividend - Re 0.60 Per Share,Interim Dividend - Re 0.60 Per Share
+value_mismatch,UNIDT,DIVIDEND,2024-08-27,2024-08-27,1.2,0.6,Interim Dividend - Re 0.60 Per Share ; Dividend - Re 0.60 Per Share,Interim Dividend - Re 0.60 Per Share
+value_mismatch,UNITEDTEA,DIVIDEND,2022-08-01,2022-08-01,2.7,1.7,Annual General Meeting/Dividend - Rs 1.70 Per Share/Special Dividend - Rs 1 Per Share,Annual General Meeting/Dividend - Rs 1.70 Per Share/Special Dividend - Rs 1 Per Share
+value_mismatch,UTIAMC,DIVIDEND,2024-07-18,2024-07-18,47.0,24,Dividend - Rs 24 Per Share & Special Dividend Rs 23 Per Share,Dividend - Rs 24 Per Share & Special Dividend Rs 23 Per Share
+value_mismatch,UTIAMC,DIVIDEND,2025-07-24,2025-07-24,48.0,26,Dividend - Rs 26 Per Share And Special Dividend Rs 22 Per Share,Dividend - Rs 26 Per Share And Special Dividend Rs 22 Per Share
+only_under_bse_in_dev,VGUARD,DIVIDEND,2022-07-20,,1.3,,Annual General Meeting/Dividend - Rs  1.30 Per Share,Final Dividend - Rs. - 1.3000
+only_under_bse_in_dev,VGUARD,DIVIDEND,2023-08-17,,1.3,,Dividend - Rs 1.30 Per Share,Final Dividend - Rs. - 1.3000
+only_under_bse_in_dev,VGUARD,DIVIDEND,2024-07-25,,1.4,,Annual General Meeting/Dividend - Rs 1.40 Per Share,Final Dividend - Rs. - 1.4000
+only_under_bse_in_dev,VGUARD,DIVIDEND,2025-07-31,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+only_under_bse_in_dev,VGUARD,DIVIDEND,2026-07-31,,1.5,,Dividend - Rs 1.50 Per Share,Final Dividend - Rs. - 1.5000
+value_mismatch,VINYLINDIA,DIVIDEND,2022-07-29,2022-07-29,10.0,5,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share
+value_mismatch,VINYLINDIA,DIVIDEND,2023-07-26,2023-07-26,10.0,5,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share,Annual General Meeting/Dividend - Rs 5 Per Share/Special Dividend - Rs 5 Per Share
+only_under_bse_in_dev,VIPIND,DIVIDEND,2022-11-03,,2.5,,Interim Dividend - Rs 2.50 Per Share,Interim Dividend - Rs. - 2.5000
+only_under_bse_in_dev,VIPIND,DIVIDEND,2023-02-02,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+only_under_bse_in_dev,VIPIND,DIVIDEND,2024-02-07,,2.0,,Interim Dividend - Rs 2 Per Share,Interim Dividend - Rs. - 2.0000
+value_mismatch,VLSFINANCE,DIVIDEND,2024-09-20,2024-09-20,2.5,1.5,Annual General Meeting/Dividend - Rs 1.5 Per Share/Special Dividend - Re 1 Per Share,Annual General Meeting/Dividend - Rs 1.5 Per Share/Special Dividend - Re 1 Per Share
+value_mismatch,VOLTAMP,DIVIDEND,2023-07-31,2023-07-31,60.0,40,Annual General Meeting/Dividend - Rs  40 Per Share/Special Dividend - Rs 20 Per Share,Annual General Meeting/Dividend - Rs  40 Per Share/Special Dividend - Rs 20 Per Share
+only_under_bse_in_dev,WABAG,DIVIDEND,2025-08-05,,4.0,,Dividend - Rs 4 Per Share,Final Dividend - Rs. - 4.0000
+only_under_bse_in_dev,WABAG,DIVIDEND,2026-07-17,,5.0,,Dividend - Rs 5 Per Sh,Final Dividend - Rs. - 5.0000
+value_mismatch,XCHANGING,DIVIDEND,2024-06-14,2024-06-14,4.0,2,Dividend - Rs 2 Per Share & Special Dividend - Rs 2 Per Share,Dividend - Rs 2 Per Share & Special Dividend - Rs 2 Per Share
+missing_in_local,360ONE,DIVIDEND,,2022-06-01,,20,,Interim Dividend Rs - 20 Per Share
+missing_in_local,AGIIL,DIVIDEND,,2025-03-19,,0.5,,Interim Dividend - Rs Per 0.50 Share
+missing_in_local,COLPAL,DIVIDEND,,2024-05-22,,10,,Special Dividend Rs -10 Per Share/Interim Dividend Rs - 26 Per Share
+missing_in_local,DVL,DIVIDEND,,2026-08-12,,2.0,,Dividend - Rs 2 Per Share
+missing_in_local,EVONILE,DIVIDEND,,2021-08-17,,10,,Dividend - Rs 10 Per Share
+missing_in_local,EVONILE,DIVIDEND,,2022-07-20,,10,,Dividend - Rs 10 Per Share
+missing_in_local,EVONILE,DIVIDEND,,2023-07-20,,10,,Annual General Meeting/Dividend - Rs 10 Per Share/Special Dividend - Rs 37.50 Per Share
+missing_in_local,KPIGREEN,DIVIDEND,,2022-05-12,,2.1,,Interim Dividend Rs - 2.10 Per Share
+missing_in_local,PRIMESECU,DIVIDEND,,2024-06-20,,1,,Annual General Meeting /Dividend - 1 Rs Per Share
+missing_in_local,TBZ,DIVIDEND,,2022-08-19,,1,,Annual General Meeting/Dividend - R E 1 Per Share
+missing_in_local,UDAYJEW,DIVIDEND,,2026-09-21,,0.5,,Dividend - Re 0.50 Per Share

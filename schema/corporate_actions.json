@@ -1,0 +1,80 @@
+{
+  "collection": "CorporateActions",
+  "indexes": [
+    {
+      "keys": [
+        [
+          "stockId",
+          1
+        ],
+        [
+          "exDate",
+          1
+        ],
+        [
+          "purpose",
+          1
+        ]
+      ],
+      "unique": true
+    },
+    {
+      "keys": [
+        [
+          "exDate",
+          1
+        ]
+      ],
+      "unique": false
+    }
+  ],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": [
+        "stockId",
+        "symbol",
+        "exDate",
+        "actionType",
+        "purpose",
+        "adjustmentFactor",
+        "priceFactor",
+        "updatedAt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "_id": {
+          "bsonType": "objectId"
+        },
+        "stockId": {
+          "bsonType": "objectId",
+          "description": "stable id of the stock; survives renames"
+        },
+        "symbol": {
+          "bsonType": "string",
+          "description": "current symbol"
+        },
+        "exDate": {
+          "bsonType": "date"
+        },
+        "actionType": {
+          "bsonType": "string"
+        },
+        "purpose": {
+          "bsonType": "string"
+        },
+        "adjustmentFactor": {
+          "bsonType": "double",
+          "description": "as the server gave it"
+        },
+        "priceFactor": {
+          "bsonType": "double",
+          "description": "factor used for adjusted prices; 1 if none"
+        },
+        "updatedAt": {
+          "bsonType": "date"
+        }
+      }
+    }
+  }
+}

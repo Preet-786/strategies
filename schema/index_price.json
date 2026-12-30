@@ -1,0 +1,177 @@
+{
+  "collection": "IndexPrice",
+  "indexes": [
+    {
+      "keys": [
+        [
+          "index_id",
+          1
+        ],
+        [
+          "record_date",
+          1
+        ]
+      ],
+      "unique": true
+    },
+    {
+      "keys": [
+        [
+          "index_name",
+          1
+        ],
+        [
+          "index_type",
+          1
+        ],
+        [
+          "short_name",
+          1
+        ],
+        [
+          "record_date",
+          -1
+        ]
+      ],
+      "unique": false
+    },
+    {
+      "keys": [
+        [
+          "record_date",
+          -1
+        ]
+      ],
+      "unique": false
+    }
+  ],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": [
+        "index_id",
+        "index_name",
+        "short_name",
+        "index_type",
+        "record_date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "_id": {
+          "bsonType": "objectId"
+        },
+        "index_id": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        },
+        "index_name": {
+          "bsonType": "string"
+        },
+        "short_name": {
+          "bsonType": "string"
+        },
+        "index_type": {
+          "bsonType": [
+            "int",
+            "long"
+          ],
+          "description": "1 price return, 2 total return"
+        },
+        "record_date": {
+          "bsonType": [
+            "int",
+            "long"
+          ],
+          "description": "UTC midnight, epoch seconds"
+        },
+        "open": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "high": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "low": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "close": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "pe": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "pb": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "div_yield": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ]
+        },
+        "created_at": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        },
+        "updated_at": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        },
+        "volume": {
+          "bsonType": [
+            "int",
+            "long",
+            "null"
+          ],
+          "description": "shares traded in the index's stocks"
+        },
+        "turnover": {
+          "bsonType": [
+            "double",
+            "int",
+            "long",
+            "null"
+          ],
+          "description": "rupees"
+        }
+      }
+    }
+  }
+}

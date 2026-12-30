@@ -1,0 +1,149 @@
+{
+  "collection": "StockPriceDaily",
+  "indexes": [
+    {
+      "keys": [
+        [
+          "stockId",
+          1
+        ],
+        [
+          "date",
+          1
+        ]
+      ],
+      "unique": true
+    },
+    {
+      "keys": [
+        [
+          "symbol",
+          1
+        ],
+        [
+          "date",
+          1
+        ]
+      ],
+      "unique": false
+    },
+    {
+      "keys": [
+        [
+          "date",
+          1
+        ]
+      ],
+      "unique": false
+    }
+  ],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": [
+        "stockId",
+        "symbol",
+        "series",
+        "date",
+        "open",
+        "high",
+        "low",
+        "close",
+        "prevClose",
+        "volume",
+        "updatedAt",
+        "adjOpen",
+        "adjHigh",
+        "adjLow",
+        "adjClose",
+        "adjPrevClose",
+        "adjVolume",
+        "adjFactor"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "_id": {
+          "bsonType": "objectId"
+        },
+        "symbol": {
+          "bsonType": "string",
+          "description": "NSE symbol"
+        },
+        "series": {
+          "enum": [
+            "EQ",
+            "BE",
+            "BZ"
+          ]
+        },
+        "date": {
+          "bsonType": "date",
+          "description": "trading date at 00:00 UTC"
+        },
+        "open": {
+          "bsonType": "double",
+          "description": "rupees, unadjusted"
+        },
+        "high": {
+          "bsonType": "double"
+        },
+        "low": {
+          "bsonType": "double"
+        },
+        "close": {
+          "bsonType": "double",
+          "description": "official closing price"
+        },
+        "prevClose": {
+          "bsonType": "double"
+        },
+        "volume": {
+          "bsonType": "long",
+          "description": "shares traded"
+        },
+        "turnover": {
+          "bsonType": [
+            "double",
+            "null"
+          ],
+          "description": "rupees"
+        },
+        "updatedAt": {
+          "bsonType": "date"
+        },
+        "adjOpen": {
+          "bsonType": "double",
+          "description": "split/bonus adjusted"
+        },
+        "adjHigh": {
+          "bsonType": "double",
+          "description": "split/bonus adjusted"
+        },
+        "adjLow": {
+          "bsonType": "double",
+          "description": "split/bonus adjusted"
+        },
+        "adjClose": {
+          "bsonType": "double",
+          "description": "split/bonus adjusted"
+        },
+        "adjPrevClose": {
+          "bsonType": "double",
+          "description": "split/bonus adjusted"
+        },
+        "adjVolume": {
+          "bsonType": "long",
+          "description": "split/bonus adjusted"
+        },
+        "adjFactor": {
+          "bsonType": "double",
+          "description": "actual price x adjFactor = adjusted price"
+        },
+        "stockId": {
+          "bsonType": "objectId",
+          "description": "stable id of the stock; survives renames"
+        }
+      }
+    }
+  }
+}

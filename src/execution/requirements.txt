@@ -1,0 +1,2 @@
+-r ../strategies/nse_weekly_volume_momentum/requirements.txt
+streamlit>=1.50,<2

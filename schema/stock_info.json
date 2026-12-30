@@ -1,0 +1,109 @@
+{
+  "collection": "StockInfo",
+  "indexes": [
+    {
+      "keys": [
+        [
+          "stockId",
+          1
+        ]
+      ],
+      "unique": true
+    },
+    {
+      "keys": [
+        [
+          "symbol",
+          1
+        ]
+      ],
+      "unique": true
+    }
+  ],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": [
+        "stockId",
+        "symbol",
+        "series",
+        "isActive",
+        "updatedAt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "_id": {
+          "bsonType": "objectId"
+        },
+        "symbol": {
+          "bsonType": "string"
+        },
+        "series": {
+          "enum": [
+            "EQ",
+            "BE",
+            "BZ"
+          ]
+        },
+        "isActive": {
+          "bsonType": "bool",
+          "description": "present in the latest symbol list"
+        },
+        "firstDate": {
+          "bsonType": "date",
+          "description": "earliest price stored"
+        },
+        "lastDate": {
+          "bsonType": "date",
+          "description": "latest price stored"
+        },
+        "historyLoadedAt": {
+          "bsonType": "date",
+          "description": "set once the full history load succeeded"
+        },
+        "updatedAt": {
+          "bsonType": "date"
+        },
+        "actionsCheckedAt": {
+          "bsonType": "date",
+          "description": "last successful corporate action lookup"
+        },
+        "adjustedOn": {
+          "bsonType": "date",
+          "description": "adjusted prices are computed as of this date"
+        },
+        "stockId": {
+          "bsonType": "objectId",
+          "description": "stable id of the stock; survives renames"
+        },
+        "previousSymbols": {
+          "bsonType": "array",
+          "description": "earlier names, newest first",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "symbol",
+              "until"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "symbol": {
+                "bsonType": "string"
+              },
+              "from": {
+                "bsonType": [
+                  "date",
+                  "null"
+                ]
+              },
+              "until": {
+                "bsonType": "date",
+                "description": "date of the rename"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

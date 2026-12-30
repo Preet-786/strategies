@@ -1,0 +1,117 @@
+{
+  "snapshot": "813289815b-2026-12-24",
+  "source": {
+    "database": "stock-data",
+    "cutoff": "2026-12-24",
+    "hashes": {
+      "indices.parquet": "b051fa160827f2f058634e6ad72832e196e51fc0cd2d3f85c097617d23032273",
+      "actions.parquet": "6431ce5761a5584616c1c2374178724d4ac60fda001568424343175cfac38543",
+      "prices.parquet": "9a9cce025291ece156388431b5c4793632083f864c7e15a6945bcf9ca3f1f508"
+    }
+  },
+  "membership_sha256": "79683a32689d7490ededc8600ddf3266d488a4b0502cdad088b002fafd695a96",
+  "settings": {
+    "experiment_id": "nse_weekly_volume_momentum",
+    "start": "2024-02-01",
+    "end": "2026-12-24",
+    "seed": 42,
+    "strategy": "dynamic_ema_ranking",
+    "universe": "COMBINED",
+    "membership": "membership/membership.csv",
+    "classifications": null,
+    "distributions": null,
+    "series": [
+      "EQ",
+      "BE"
+    ],
+    "symbols": [],
+    "exclude_regex": null,
+    "min_price": 20.0,
+    "price_filter": "point_in_time",
+    "min_turnover": 0.0,
+    "min_coverage": 0.0,
+    "lookback_months": 18,
+    "rebalance_months": 6,
+    "top_n": 5,
+    "capital": 1000000.0,
+    "cost": 0.002,
+    "mode": "research",
+    "charges": [],
+    "participation": 0.01,
+    "settlement_days": 0,
+    "idle_rate": 0.0,
+    "rebalance": "reset",
+    "rank": "net",
+    "weights": {
+      "net": 0.3,
+      "calmar": 0.2,
+      "rs": 0.2,
+      "consistency": 0.15,
+      "profit_factor": 0.1,
+      "liquidity": 0.05
+    },
+    "min_trades": 0,
+    "min_win_rate": 0.0,
+    "include_forced": true,
+    "rs_months": 6,
+    "rs_filter": null,
+    "regime": null,
+    "exit": "profit_lock",
+    "volume_exit": "surge",
+    "exit_volume_multiple": 2.0,
+    "atr_multiple": 3.0,
+    "trail": 0.12,
+    "intraday": false,
+    "take_profit": 0.25,
+    "hold_fraction": 0.5,
+    "filters": [
+      "volume"
+    ],
+    "volume_multiple": 1.25,
+    "adx_min": 20.0,
+    "separation": 0.01,
+    "extension": 0.2,
+    "watchlist": null,
+    "refresh_watchlist": false,
+    "sector_limit": null,
+    "sector_cap": null,
+    "correlation_limit": null,
+    "sizing": "equal",
+    "risk": 0.01,
+    "max_weight": 1.0,
+    "random_runs": 500
+  },
+  "quality": {
+    "rows": 2862517,
+    "stock_ids": 3021,
+    "start": "2021-08-13",
+    "end": "2026-12-24",
+    "duplicate_rows": 0,
+    "invalid_prices": 0,
+    "invalid_ohlc": 0,
+    "zero_volume": 0,
+    "actions": {
+      "DIVIDEND": 8261,
+      "OTHER": 3218,
+      "SPLIT": 280,
+      "BONUS": 274,
+      "INFERRED_SPLIT": 47,
+      "INFERRED_CONSOLIDATION": 1
+    },
+    "index_only_sessions": [],
+    "unavailable_indices": [
+      "NIFTY 500 TRI"
+    ],
+    "limitations": [
+      "Database may omit delisted securities and some trading days. No ISIN or delivery data.",
+      "No inferred cash entitlement from action text. Only supplied distributions are booked.",
+      "No verified security type beyond series. Gaps and prolonged inactivity require review.",
+      "Historical index membership and classifications require effective-dated files."
+    ],
+    "gaps_over_25pct": 79,
+    "missing_sessions_after_first": 33246,
+    "inactive_10_sessions": 57,
+    "stale_5_sessions": 70,
+    "symbol_changes": 0
+  }
+}

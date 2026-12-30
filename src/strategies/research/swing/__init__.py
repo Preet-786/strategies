@@ -1,0 +1,1 @@
+"""Short-term swing setups."""

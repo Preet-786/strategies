@@ -1,0 +1,85 @@
+{
+  "collection": "IndexInfo",
+  "indexes": [
+    {
+      "keys": [
+        [
+          "index_id",
+          1
+        ]
+      ],
+      "unique": true
+    },
+    {
+      "keys": [
+        [
+          "index_type",
+          1
+        ]
+      ],
+      "unique": false
+    }
+  ],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": [
+        "index_id",
+        "index_display_name",
+        "index_names",
+        "index_type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "_id": {
+          "bsonType": "objectId"
+        },
+        "index_id": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        },
+        "index_display_name": {
+          "bsonType": "string"
+        },
+        "index_type": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        },
+        "index_names": {
+          "bsonType": "array",
+          "items": {
+            "bsonType": "object",
+            "required": [
+              "index_name",
+              "short_name"
+            ],
+            "properties": {
+              "index_name": {
+                "bsonType": "string"
+              },
+              "short_name": {
+                "bsonType": "string"
+              }
+            }
+          }
+        },
+        "created_at": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        },
+        "updated_at": {
+          "bsonType": [
+            "int",
+            "long"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+ "NSE bhavcopy": [
+  {
+   "uploaded": "28 Dec 16:33:03",
+   "seen": "17:00",
+   "rows": 3784,
+   "change": "",
+   "file": "/home/preet/Desktop/preet/temp/strategies/reports/bhavcopy_monitor/data/2026-12-28/NSE_bhavcopy_v1"
+  }
+ ],
+ "NSE full bhavdata (with delivery)": [
+  {
+   "uploaded": "28 Dec 17:00:45",
+   "seen": "17:15",
+   "rows": 3600,
+   "change": "",
+   "file": "/home/preet/Desktop/preet/temp/strategies/reports/bhavcopy_monitor/data/2026-12-28/NSE_full_bhavdata_v1"
+  }
+ ],
+ "NSE PR zip": [
+  {
+   "uploaded": "28 Dec 17:15:34",
+   "seen": "17:30",
+   "rows": 19162,
+   "change": "",
+   "file": "/home/preet/Desktop/preet/temp/strategies/reports/bhavcopy_monitor/data/2026-12-28/NSE_PR_zip_v1"
+  }
+ ],
+ "BSE bhavcopy": [
+  {
+   "uploaded": "28 Dec 16:29:23",
+   "seen": "16:30",
+   "rows": 5291,
+   "change": "",
+   "file": "/home/preet/Desktop/preet/temp/strategies/reports/bhavcopy_monitor/data/2026-12-28/BSE_bhavcopy_v1"
+  }
+ ]
+}
