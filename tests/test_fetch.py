@@ -135,8 +135,10 @@ class Database(DatabaseCase):
         with mock.patch.object(nse_mcp, "equity_symbols", return_value=live), \
                 mock.patch.object(nse_mcp, "quotes", return_value=quotes), \
                 mock.patch.object(nse_mcp, "history", history), \
+                mock.patch.object(fetch.index_constituents, "refresh_due_indexes", return_value=[]) as refresh_indexes, \
                 mock.patch.object(mongo, "connect", return_value=mongo.connect(name=TEST_DB)):
             self.assertEqual(fetch.main(["daily"]), 0)
+        refresh_indexes.assert_called_once()
         stored = {d["symbol"]: (d["date"].day, d.get("turnover")) for d in self.db.StockPriceDaily.find()}
         self.assertEqual(stored, {"SAME": (24, 2e7), "OLD": (20, 15.0)})
         self.assertEqual(sorted(asked), ["BLOCK", "OLD"])

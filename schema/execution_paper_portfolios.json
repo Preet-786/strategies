@@ -1,0 +1,31 @@
+{
+  "collection": "ExecutionPaperPortfolios",
+  "indexes": [],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": ["_id", "revision", "month", "holdings", "cash_inr", "runs"],
+      "properties": {
+        "_id": {"bsonType": "string", "description": "Strategy ID"},
+        "revision": {"bsonType": ["int", "long"], "minimum": 1},
+        "month": {"bsonType": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"},
+        "holdings": {"bsonType": "array"},
+        "cash_inr": {"bsonType": "double", "minimum": 0},
+        "runs": {
+          "bsonType": "array",
+          "minItems": 1,
+          "items": {
+            "bsonType": "object",
+            "required": ["month", "report", "state", "recorded_at"],
+            "properties": {
+              "month": {"bsonType": "string"},
+              "report": {"bsonType": "object"},
+              "state": {"bsonType": "object"},
+              "recorded_at": {"bsonType": "date"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

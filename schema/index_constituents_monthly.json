@@ -1,0 +1,48 @@
+{
+  "collection": "IndexConstituentsMonthly",
+  "indexes": [
+    {
+      "keys": [["index", 1], ["month", 1]],
+      "unique": true
+    }
+  ],
+  "validator": {
+    "$jsonSchema": {
+      "bsonType": "object",
+      "required": ["index", "month", "asOf", "members", "source", "updatedAt"],
+      "properties": {
+        "index": {"bsonType": "string"},
+        "month": {"bsonType": "string", "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"},
+        "asOf": {"bsonType": "date"},
+        "members": {
+          "bsonType": "array",
+          "minItems": 1,
+          "items": {
+            "bsonType": "object",
+            "required": ["symbol", "series"],
+            "properties": {
+              "symbol": {"bsonType": "string", "minLength": 1},
+              "series": {"bsonType": "string", "minLength": 1}
+            }
+          }
+        },
+        "source": {"bsonType": "string"},
+        "updatedAt": {"bsonType": "date"},
+        "captures": {
+          "bsonType": "array",
+          "minItems": 1,
+          "items": {
+            "bsonType": "object",
+            "required": ["asOf", "members", "source", "updatedAt"],
+            "properties": {
+              "asOf": {"bsonType": "date"},
+              "members": {"bsonType": "array", "minItems": 1},
+              "source": {"bsonType": "string"},
+              "updatedAt": {"bsonType": "date"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

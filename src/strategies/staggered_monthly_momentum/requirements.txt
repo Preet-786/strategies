@@ -1,0 +1,4 @@
+pandas>=2.2
+numpy>=2.2
+pyarrow>=19
+pymongo>=4.9

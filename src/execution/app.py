@@ -12,17 +12,25 @@ import streamlit as st
 from pymongo.errors import PyMongoError
 
 from execution.ledger import DATABASE, TradeLedger, initialize
+from execution.paper_portfolio import latest_portfolio
 from execution.scanner import load_scan
+from execution.staggered_monthly_momentum import RESULT_KEY, monthly_momentum_workspace
 from strategies.nse_weekly_volume_momentum.strategy import (
     DISPLAY_NAME,
     LEDGER_KEY,
     STRATEGY_ID,
 )
+from strategies.staggered_monthly_momentum.strategy import DISPLAY_NAME as MONTHLY_NAME
+from strategies.staggered_monthly_momentum.strategy import LEGACY_STRATEGY_ID
+from strategies.staggered_monthly_momentum.strategy import STRATEGY_ID as MONTHLY_ID
 from utils.market_data import snapshot
 from utils.mongo import connect
 
 LOCAL = ZoneInfo("Asia/Kolkata")
-STRATEGIES = {STRATEGY_ID: DISPLAY_NAME}
+STRATEGIES = {
+    STRATEGY_ID: (DISPLAY_NAME, "View opportunities"),
+    MONTHLY_ID: (MONTHLY_NAME, "Open paper planner"),
+}
 ENTRY_STATUS_STYLES = {
     "Entry signal": "background-color: #dcfce7; color: #14532d; font-weight: 600",
     "Already held": "background-color: #dbeafe; color: #1e3a8a",
@@ -269,15 +277,17 @@ def history_tab(history):
 
 
 def select_strategy(strategy):
+    if strategy != MONTHLY_ID:
+        st.session_state.pop(RESULT_KEY, None)
     st.session_state.selected_strategy = strategy
 
 
 def strategy_list():
-    for strategy, title in STRATEGIES.items():
+    for strategy, (title, action) in STRATEGIES.items():
         with st.container(border=True):
             st.subheader(title)
             st.button(
-                "View opportunities",
+                action,
                 key=f"view-{strategy}",
                 on_click=select_strategy,
                 args=(strategy,),
@@ -312,9 +322,39 @@ def current_scan(today, *, needed=True):
     return scan
 
 
+def holdings_tab(positions):
+    rows = [
+        {"Strategy": DISPLAY_NAME, "Type": "Recorded trade", "Symbol": position["symbol"],
+         "Shares": position["quantity"], "Record date": position["entry_date"]}
+        for position in positions
+    ]
+    try:
+        db = connect()
+        with db.client:
+            _, latest = latest_portfolio(db)
+    except PyMongoError as error:
+        st.warning(f"Paper holdings unavailable. {error}")
+    else:
+        if latest:
+            rows.extend(
+                {"Strategy": MONTHLY_NAME, "Type": "Paper", "Symbol": holding["symbol"],
+                 "Shares": holding["shares"], "Record date": latest["state"]["executed"]}
+                for holding in latest["report"]["holdings"]
+            )
+            st.caption(
+                f"{MONTHLY_NAME} · Paper cash ₹{latest['report']['cash_inr']:,.2f}"
+            )
+    if rows:
+        st.dataframe(rows, hide_index=True, width="stretch")
+    else:
+        st.info("There are no recorded holdings.")
+
+
 def homepage(today):
     st.title("Strategy execution")
-    strategies, held, closed = st.tabs(["Strategies", "Open trades", "Trade history"])
+    strategies, holdings, held, closed = st.tabs(
+        ["Strategies", "Holdings", "Open trades", "Trade history"]
+    )
     with strategies:
         strategy_list()
     try:
@@ -324,7 +364,11 @@ def homepage(today):
         history = ledger.history()
     except (ValueError, PyMongoError) as error:
         st.error(f"Unable to open the execution ledger. {error}")
+        with holdings:
+            holdings_tab([])
         return
+    with holdings:
+        holdings_tab(positions)
     with held:
         st.metric("Open trades", len(positions))
         positions_tab(
@@ -337,7 +381,10 @@ def homepage(today):
 
 def strategy_workspace(strategy, today):
     st.button("Back to homepage", on_click=select_strategy, args=(None,))
-    st.title(STRATEGIES[strategy])
+    st.title(STRATEGIES[strategy][0])
+    if strategy == MONTHLY_ID:
+        monthly_momentum_workspace(today)
+        return
     st.caption("Weekly entry signals and manually recorded fills")
     try:
         ledger = TradeLedger(database(), LEDGER_KEY)
@@ -354,6 +401,9 @@ def main():
     if note := st.session_state.pop("notice", None):
         st.success(note)
     strategy = st.session_state.get("selected_strategy")
+    if strategy == LEGACY_STRATEGY_ID:
+        strategy = MONTHLY_ID
+        st.session_state.selected_strategy = strategy
     if strategy in STRATEGIES:
         strategy_workspace(strategy, today)
     else:

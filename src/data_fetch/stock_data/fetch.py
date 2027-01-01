@@ -7,10 +7,12 @@ import argparse
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date, datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 from bson.int64 import Int64
 from pymongo.errors import PyMongoError
 
+from data_fetch import index_constituents
 from data_fetch.stock_data import adjust, bhavcopy, nse_mcp, store, symbol_changes
 from utils import mongo
 
@@ -199,11 +201,16 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     db = mongo.connect()
+    with db.client:
+        return run_command(db, args, datetime.now(ZoneInfo("Asia/Kolkata")).date())
+
+
+def run_command(db, args, today):
     if args.command == "fill-gaps":
         return fill_gaps(db)
     try:
         mongo.apply_schema(db)
-        live = {**bhavcopy.listed("BZ", date.today()), **nse_mcp.equity_symbols()}
+        live = {**bhavcopy.listed("BZ", today), **nse_mcp.equity_symbols()}
         store.update_symbols(db, live, symbol_changes.load())
     except FAILURES as error:
         print(f"Could not start: {error}", file=sys.stderr)
@@ -216,12 +223,18 @@ def main(argv=None):
     symbols = wanted & live.keys()
 
     # Adjustments come first, so that new rows are written already adjusted.
-    failures = adjust.refresh(db, sorted(symbols), date.today())
+    failures = adjust.refresh(db, sorted(symbols), today)
     if args.command == "historical":
         failures += historical(db, symbols, args.since, args.reload)
     elif args.date:
         failures += daily_on(db, symbols, args.date)
     else:
         failures += daily_latest(db, symbols, live)
+
+    if args.command == "daily" and (args.date is None or args.date == today):
+        try:
+            failures += index_constituents.refresh_due_indexes(db, today)
+        except index_constituents.FETCH_ERRORS as error:
+            failures.append(f"index constituents: {error}")
 
     return report(failures)
