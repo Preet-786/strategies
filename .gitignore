@@ -4,5 +4,9 @@
 .cache/
 .pytest_cache/
 __pycache__/
-.claude/
 logs/
+gh-login.md
+
+# Streamlit agent skills (environment-specific symlinks)
+.agents/skills/developing-with-streamlit
+.claude/skills/developing-with-streamlit

@@ -1,10 +1,13 @@
-"""C6 signals and self-financing whole-share targets. Money is integer paise."""
+"""Monthly momentum signals and whole-share targets. Money is integer paise."""
 
 from collections import Counter
 from fractions import Fraction
 
-CONTRIBUTION = 30_000 * 100
+DEFAULT_CONTRIBUTION = 30_000 * 100
 START = "2027-01"
+STRATEGY_ID = "staggered_monthly_momentum"
+LEGACY_STRATEGY_ID = "staggered_c6"
+DISPLAY_NAME = "Staggered Monthly Momentum"
 
 
 def signals(history, members, held):
@@ -34,11 +37,17 @@ def targets(slots, reset, above, ranking):
     return chosen
 
 
-def allocate(slots, chosen, reset, get_price, bps):
+def trade_fee(value, bps):
+    return (value * bps + 9999) // 10000
+
+
+def allocate(
+    slots, chosen, reset, get_price, bps, *, contribution=DEFAULT_CONTRIBUTION
+):
     """Charge only changes within a batch. Carry cash separately in each slot."""
 
     def fee(value):
-        return (value * bps + 9999) // 10000
+        return trade_fee(value, bps)
 
     def value(slot):
         return slot["qty"] * get_price(slot["id"]) if slot["qty"] else 0
@@ -46,7 +55,7 @@ def allocate(slots, chosen, reset, get_price, bps):
     old = {slot["id"]: slot["qty"] for slot in slots if slot["id"]}
     if reset:
         # Reserve exit fees, then divide the net proceeds across three slots.
-        proceeds = CONTRIBUTION + sum(value(s) + s["cash"] for s in slots)
+        proceeds = contribution + sum(value(s) + s["cash"] for s in slots)
         proceeds -= sum(
             fee(q * get_price(k)) for k, q in old.items() if k not in chosen
         )

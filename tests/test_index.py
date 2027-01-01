@@ -1,9 +1,13 @@
 import unittest
-from datetime import date
+from datetime import date, datetime
+from io import BytesIO
+from unittest.mock import patch
 
 from test_fetch import DatabaseCase
 
+from data_fetch import index_constituents
 from data_fetch.index_data import snapshot, store
+from utils.index_constituents import load_equity_snapshot, save_snapshot
 
 HEADER = ",".join(snapshot.COLUMNS) + "\n"
 DAY = date(2026, 12, 24)
@@ -19,6 +23,106 @@ class Snapshot(unittest.TestCase):
         self.assertEqual([(r["name"], r["close"], r["pe"], r["pb"], r["div_yield"]) for r in rows],
                          [("Nifty 50", 110.0, 20.0, None, None)])
         self.assertIsNone(snapshot.parse("<html></html>", DAY))
+
+
+class ConstituentDownload(unittest.TestCase):
+    def test_index_selects_its_official_file_and_retains_extra_members(self):
+        csv = "Symbol,Series\n" + "".join(f"S{i},EQ\n" for i in range(50)) + "EXTRA,RR\n"
+        response = BytesIO(csv.encode())
+        with patch.object(index_constituents, "urlopen", return_value=response) as fetch:
+            members, source = index_constituents.fetch_members("NIFTY_50", None)
+        self.assertTrue(source.endswith("/ind_nifty50list.csv"))
+        self.assertEqual(fetch.call_args.args[0].full_url, source)
+        self.assertEqual(len(members), 51)
+        self.assertEqual(members[-1], {"symbol": "EXTRA", "series": "RR"})
+
+
+class MonthlyConstituents(DatabaseCase):
+    def test_scheduled_refresh_catches_up_and_retries_only_failed_indices(self):
+        indices = {"NIFTY_50": ("one.csv", 1), "NIFTY_500": ("two.csv", 1)}
+        first, second = date(2027, 1, 2), date(2027, 1, 15)
+        initial = ([{"symbol": "A", "series": "EQ"}], "initial.csv")
+        latest = ([{"symbol": "B", "series": "EQ"}], "latest.csv")
+        with (
+            patch.object(index_constituents, "INDEX_FILES", indices),
+            patch.object(
+                index_constituents,
+                "fetch_members",
+                side_effect=[initial, initial, OSError("offline"), latest, latest],
+            ) as fetch,
+        ):
+            self.assertEqual(index_constituents.refresh_due_indexes(self.db, first), [])
+            self.assertEqual(index_constituents.refresh_due_indexes(self.db, date(2027, 1, 14)), [])
+            self.assertEqual(
+                index_constituents.refresh_due_indexes(self.db, second),
+                ["NIFTY_50 constituents: offline"],
+            )
+            self.assertEqual(index_constituents.refresh_due_indexes(self.db, second), [])
+            self.assertEqual(index_constituents.refresh_due_indexes(self.db, date(2027, 1, 30)), [])
+            self.assertEqual([call.args[0] for call in fetch.call_args_list],
+                             ["NIFTY_50", "NIFTY_500", "NIFTY_50", "NIFTY_500", "NIFTY_50"])
+        self.assertEqual(load_equity_snapshot(self.db, first), {"A"})
+        self.assertEqual(load_equity_snapshot(self.db, second), {"B"})
+        self.assertEqual(load_equity_snapshot(self.db, date(2027, 1, 14), max_age_days=25), {"A"})
+
+    def test_late_import_preserves_latest_snapshot_and_legacy_date(self):
+        self.db.IndexConstituentsMonthly.insert_one({
+            "index": "NIFTY_500", "month": "2026-12", "asOf": datetime(2026, 12, 31),
+            "members": [{"symbol": "END", "series": "EQ"}], "source": "legacy.csv",
+            "updatedAt": datetime(2026, 12, 31),
+        })
+        save_snapshot(self.db, "NIFTY_500", DAY, [{"symbol": "START", "series": "EQ"}], "older.csv")
+        self.assertEqual(load_equity_snapshot(self.db, DAY), {"START"})
+        self.assertEqual(load_equity_snapshot(self.db, date(2026, 12, 31)), {"END"})
+        self.assertEqual(self.db.IndexConstituentsMonthly.find_one()["asOf"].day, 31)
+
+    def test_upserts_each_index_and_month_independently(self):
+        for index, symbol in (("NIFTY_50", "A"), ("NIFTY_100", "B")):
+            save_snapshot(self.db, index, DAY, [{"symbol": symbol, "series": "EQ"}], "file.csv")
+        save_snapshot(
+            self.db, "NIFTY_50", DAY,
+            [{"symbol": "C", "series": "EQ"}, {"symbol": "R", "series": "RR"}], "file.csv",
+        )
+        self.assertEqual(self.db.IndexConstituentsMonthly.count_documents({}), 2)
+        self.assertEqual(load_equity_snapshot(self.db, DAY, index="NIFTY_50"), {"C"})
+        self.assertEqual(load_equity_snapshot(self.db, DAY, index="NIFTY_100"), {"B"})
+        saved = self.db.IndexConstituentsMonthly.find_one({"index": "NIFTY_50"})
+        self.assertEqual(len(saved["members"]), 2)
+
+    def test_refresh_downloads_only_when_latest_snapshot_is_over_25_days_old(self):
+        old_members = [{"symbol": "A", "series": "EQ"}]
+        new_members = [{"symbol": "B", "series": "EQ"}]
+        save_snapshot(self.db, "NIFTY_500", DAY, old_members, "old.csv")
+        session = date(2027, 1, 19)
+        with (
+            patch.object(index_constituents, "latest_price_date", return_value=session),
+            patch.object(
+                index_constituents, "fetch_members", return_value=(new_members, "new.csv")
+            ) as download,
+        ):
+            self.assertEqual(
+                index_constituents.refresh_nifty_500(self.db, date(2027, 1, 18)),
+                (DAY, False),
+            )
+            download.assert_not_called()
+            self.assertEqual(index_constituents.refresh_nifty_500(self.db, session), (session, True))
+            self.assertEqual(index_constituents.refresh_nifty_500(self.db, session), (session, False))
+            download.assert_called_once_with("NIFTY_500", None)
+        self.assertEqual(load_equity_snapshot(self.db, DAY), {"A"})
+        self.assertEqual(
+            load_equity_snapshot(self.db, date(2027, 1, 29), max_age_days=25), {"B"}
+        )
+        with self.assertRaisesRegex(ValueError, "No Nifty 500 monthly snapshot"):
+            load_equity_snapshot(self.db, date(2027, 1, 18), max_age_days=25)
+
+    def test_missing_snapshot_fetches_and_saves_to_mongodb(self):
+        members = [{"symbol": "A", "series": "EQ"}]
+        with (
+            patch.object(index_constituents, "latest_price_date", return_value=DAY),
+            patch.object(index_constituents, "fetch_members", return_value=(members, "live.csv")),
+        ):
+            self.assertEqual(index_constituents.refresh_nifty_500(self.db, DAY), (DAY, True))
+        self.assertEqual(load_equity_snapshot(self.db, DAY), {"A"})
 
 
 class Save(DatabaseCase):

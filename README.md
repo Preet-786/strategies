@@ -12,7 +12,7 @@ Collections: `StockInfo`, `StockPriceDaily` and `CorporateActions`, linked by `s
     src/data_fetch/    fetching: stock_data/ and index_data/
     src/utils/         common helpers (MongoDB connection)
     src/strategies/    trading strategies
-    src/execution/     weekly signals and manual fill tracking
+    src/execution/     weekly execution and monthly paper planning
     plans/             design and plan
     tests/
 
@@ -39,7 +39,7 @@ The [NSE Weekly Volume Momentum backtest](src/strategies/nse_weekly_volume_momen
 
 [Swing strategy research](src/strategies/research/README.md) compares daily setups, one folder each.
 
-The [execution workspace](src/execution/README.md) scans the current strategy basket and records fills in MongoDB.
+The [execution workspace](src/execution/README.md) scans the weekly strategy basket, records its fills in MongoDB, and runs the Staggered Monthly Momentum paper planner.
 
 ## Test
 
@@ -69,3 +69,27 @@ Needs MongoDB; uses the `stock-data-unittest` database and drops it afterwards.
 New days come from NSE's daily index snapshot CSV, which has price-return indices only (with PE, PB
 and dividend yield, volume and turnover). `IndexPrice` holds no total-return or BSE rows (`IndexInfo` still lists those indices). `record_date` is epoch
 seconds, as in the source database, unlike the stock collections, which use dates.
+
+### Monthly Nifty index constituents
+
+The daily stock fetch captures constituents for all supported indices on the
+first run in each half of the month, starting on the 1st and 15th in India.
+If a download fails, the next daily run retries that index. Past-date price
+backfills do not download live membership.
+
+For an on-demand month-end capture, use the last NSE session date after loading
+prices for it.
+
+```sh
+.env/bin/python -m data_fetch.index_constituents --all --as-of 2026-12-31
+.env/bin/python -m data_fetch.index_constituents --index NIFTY_50 --index NIFTY_MIDCAP_150 --as-of 2026-12-31
+```
+
+The fetcher uses [NSE Indices constituent downloads](https://www.niftyindices.com/indices/equity/broad-based-indices).
+`--all` covers Nifty 50, Next 50, 100, 200, 500, Midcap 50/100/150 and Select,
+Smallcap 50/100/250/500, Microcap 250, LargeMidcap 250, MidSmallcap 400, and
+Total Market. The default is Nifty 500.
+
+`IndexConstituentsMonthly` stores the latest list and dated captures for each
+index and month. Repeating a date updates that capture. To import a verified
+file for a past month, pass one `--index` and `--csv path/to/verified-constituents.csv`.

@@ -7,11 +7,27 @@ import numpy as np
 import pandas as pd
 import pytest
 from bson.decimal128 import Decimal128
+from streamlit.testing.v1 import AppTest
 
 from execution.ledger import price
 from execution.scanner import Scan, completed_sunday, reset_schedule
 from strategies.nse_weekly_volume_momentum.strategy import configuration
 from utils.backtesting.rules import Policy
+
+
+def test_saved_and_current_reports_can_show_downloads_together():
+    ui = AppTest.from_string(
+        """
+from execution.staggered_monthly_momentum import show_plan
+report = {"month": "2027-01", "signal": "2026-12-31", "mode": "manual",
+          "cost_bps": 20, "contribution_inr": 0, "cash_inr": 0, "value_inr": 0,
+          "ranked_count": 0, "top3": [], "orders": [], "holdings": []}
+state = {"executed": "2027-01-01"}
+show_plan(report, state)
+show_plan(report, state, key_prefix="saved-momentum-execution")
+"""
+    ).run()
+    assert not ui.exception
 
 
 def test_price_rejects_nonpositive_and_out_of_range_values():
